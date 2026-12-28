@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>写给 Liam 的 M-VAVE FM-1 声音魔法盒</title>
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <div class="rainbow-bar"></div>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-badge">FM-1</span>
+        <span>宁宇轩 Liam 的声音魔法盒</span>
+      </a>
+
+      <nav class="nav-tabs" aria-label="页面切换">
+        <a class="nav-tab active" href="./index.html">给 Liam 看</a>
+        <a class="nav-tab" href="./parents.html">给爸妈看</a>
+      </nav>
+
+      <div class="nav-right">
+        <div class="lang-switch" aria-label="语言切换">
+          <a class="active" href="./index.html">中文</a>
+          <span class="sep"></span>
+          <a href="./fr/index.html" lang="fr">FR</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <span class="eyebrow">FOR LIAM · POCKET SYNTH · 635+ FIRMWARES</span>
+            <h1 class="hero-title">
+              一台<span class="accent">小橙盒</span>，<br />
+              变身<span class="accent-pink">百变乐器</span>！
+            </h1>
+            <p class="hero-desc">
+              嗨，<strong>Liam（宁宇轩）</strong>！欢迎打开属于你的 <strong>M-VAVE FM-1</strong> 声音游乐场。
+              它长得像一台迷你游戏机，其实是一台装得进口袋的<strong>电子音乐魔法盒</strong>——拧拧旋钮、按按小琴键，就能做出复古游戏、科幻电影和电子舞曲一样的酷炫声音！
+            </p>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="https://thefirmwarehub.com/" target="_blank" rel="noopener">去挑新固件 →</a>
+              <a class="btn" href="#how-to-play">看看怎么玩</a>
+              <a class="btn btn-soft" href="./parents.html">给爸妈看 ▸</a>
+            </div>
+          </div>
+
+          <div class="hero-stage">
+            <div class="hero-dots" aria-hidden="true">
+              <i style="background:#0b8f92"></i>
+              <i style="background:#d94382"></i>
+              <i style="background:#f2c94c"></i>
+            </div>
+            <img src="./images/fm1-orange.png" alt="橙色 M-VAVE FM-1 迷你 FM 合成器正面实物图" />
+            <div class="hero-caption">
+              <span>27 KEYS · 8 KNOBS · COLOR TFT</span>
+              <span>~12H BATTERY</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 本地 720p 开场演示视频（自动静音播放，一键开声） -->
+    <section id="demo-video" style="padding: 12px 0 42px; border-top: none;">
+      <div class="wrap">
+        <div class="video-hero-box">
+          <div class="video-hero-head">
+            <div class="video-hero-title">
+              <span class="video-rec-dot" aria-hidden="true"></span>
+              <span>先看一段演示：FM-1 玩起来有多酷！</span>
+            </div>
+            <div class="video-hero-actions">
+              <button class="btn btn-primary" id="video-sound-btn" type="button" style="padding: 7px 14px; font-size: 13px;">🔊 开启声音</button>
+              <a class="btn btn-soft" href="https://www.youtube.com/watch?v=EnmxVIorZfw" target="_blank" rel="noopener" style="padding: 7px 14px; font-size: 13px;">原视频 ↗</a>
+            </div>
+          </div>
+          <div class="video-hero-frame">
+            <video id="hero-demo-video" src="./videos/hero-demo.mp4" autoplay muted loop playsinline controls preload="auto"></video>
+          </div>
+          <div class="video-hero-note">
+            <span>打开网页自动播放 · 因浏览器限制默认静音，点击右上角「开启声音」即可听见音乐</span>
+            <span>720P LOCAL MP4 · H.264</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 身世与热度 + 小词典 -->
+    <section id="story">
+      <div class="wrap">
+        <span class="eyebrow cyan">ORIGIN &amp; HYPE</span>
+        <h2 class="section-title">身世小档案：小小身体，大大名气</h2>
+        <p class="section-lead">
+          1980 年代有一台超有名的电子琴叫 <strong>Yamaha DX7</strong>，当年好多流行歌、动画片和电子游戏配乐都靠它发出亮晶晶的电钢琴和金属音色。M-VAVE FM-1 把这种经典声音塞进了手掌大的小盒子里——价格却只要几十美元！
+        </p>
+
+        <div class="grid-4" style="margin-bottom: 24px;">
+          <div class="stat-card">
+            <div class="stat-num">635+</div>
+            <div class="stat-label">社区固件总数</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num cyan">6-OP</div>
+            <div class="stat-label">经典 FM 合成引擎</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num ok">~12H</div>
+            <div class="stat-label">满电续航时间</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num pink">1 MIN</div>
+            <div class="stat-label">换一次“乐器大脑”</div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card accent-top top-orange">
+            <h3>为什么全世界都在玩它？</h3>
+            <p>
+              别看它小小一台，自带小喇叭、彩屏和 27 个硅胶小琴键，真正让它爆火的原因是：<strong>它是一台“能自己换大脑”的乐器玩具！</strong>全世界的程序员和音乐人都在免费给它写新系统，社区里甚至掀起了一场好玩的“固件大战”。
+            </p>
+          </div>
+          <div class="card accent-top top-cyan">
+            <h3>到底有多火？</h3>
+            <p>
+              光是在社区仓库 <strong>The Firmware Hub</strong> 上，就已经聚集了 <strong>635 款</strong>不同固件（其中 <strong>624 款</strong>开源固件可直接用浏览器一键刷入）。最受欢迎的 <strong>SLOOP</strong> 固件已被安装 <strong>28,000+ 次</strong>，<strong>JIANT FM</strong> 18,000+ 次，<strong>Skiff</strong> 13,000+ 次！
+            </p>
+          </div>
+        </div>
+
+        <!-- 小词典 -->
+        <div class="glossary">
+          <div class="glossary-item orange-bar">
+            <span class="glossary-term">小词典 · 01</span>
+            <h4>什么是“6 算子 FM 合成”？</h4>
+            <p>
+              可以把它想象成 <strong>6 个会“唱歌”的小喇叭</strong>（音乐里叫“算子”）。它们不光自己发声，还能互相“推一把、抖一抖”：有的负责稳稳打底，有的负责轻轻颤动，6 个配合在一起，就能变出清脆电钢琴、钟声、机器人说话和宇宙飞船音效！
+            </p>
+          </div>
+          <div class="glossary-item">
+            <span class="glossary-term">小词典 · 02</span>
+            <h4>什么是“固件（Firmware）”？</h4>
+            <p>
+              它就是装在机器大脑里的<strong>控制程序</strong>，决定屏幕长什么样、每个按钮管什么用。给 FM-1 换固件，就像<strong>给掌机换一张不同的游戏卡带</strong>——还是这一台小橙盒，插进新“卡带”，它就立刻变成一台全新的乐器！
+            </p>
+          </div>
+        </div>
+
+        <div class="visual-frame">
+          <img src="./images/fm1-community-grass.png" alt="全球玩家用 3D 打印外壳和旋钮帽改造的各式 M-VAVE FM-1 合照" />
+          <div class="visual-cap">全球玩家改出来的各种“皮肤”——换外壳、换彩色旋钮帽，每一台 FM-1 都能变得独一无二。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 多种固件 -->
+    <section id="firmwares">
+      <div class="wrap">
+        <span class="eyebrow pink">FIRMWARE CARTRIDGES</span>
+        <h2 class="section-title">一台机器，变身 600+ 种乐器</h2>
+        <p class="section-lead">
+          和爸妈一起用 Chrome 或 Edge 打开 <a href="https://thefirmwarehub.com/" target="_blank" rel="noopener"><strong>The Firmware Hub</strong></a>，连上数据线点一下 <strong>Install</strong>，大约 1 分钟就能变身成功！还没决定先刷哪一个？网站里还能直接用浏览器模拟器先试听。
+        </p>
+
+        <!-- 8-bit 像素 SVG：换固件 = 换卡带 -->
+        <div class="visual-frame" style="background: #f8f5f0;">
+          <svg viewBox="0 0 880 230" shape-rendering="crispEdges" role="img" aria-label="橙色 FM-1 旁边漂浮 4 张彩色像素卡带示意图">
+            <!-- 左侧两张卡带 -->
+            <g transform="translate(48,46)">
+              <rect x="0" y="16" width="118" height="128" rx="6" fill="#0b8f92" stroke="#1e1b1c" stroke-width="4"/>
+              <rect x="14" y="34" width="90" height="62" rx="3" fill="#ffffff" stroke="#1e1b1c" stroke-width="3"/>
+              <rect x="26" y="48" width="66" height="12" fill="#0b8f92"/>
+              <rect x="26" y="68" width="44" height="8" fill="#d5ccc0"/>
+              <text x="59" y="128" text-anchor="middle" font-family="monospace" font-size="18" font-weight="900" fill="#ffffff">SLOOP</text>
+              <polygon points="48,144 70,144 59,158" fill="#1e1b1c"/>
+            </g>
+            <g transform="translate(192,26)">
+              <rect x="0" y="16" width="118" height="128" rx="6" fill="#d94382" stroke="#1e1b1c" stroke-width="4"/>
+              <rect x="14" y="34" width="90" height="62" rx="3" fill="#ffffff" stroke="#1e1b1c" stroke-width="3"/>
+              <circle cx="44" cy="65" r="11" fill="#d94382"/>
+              <circle cx="74" cy="59" r="8" fill="#f2c94c"/>
+              <circle cx="70" cy="80" r="6" fill="#5cb8f5"/>
+              <text x="59" y="128" text-anchor="middle" font-family="monospace" font-size="16" font-weight="900" fill="#ffffff">JIANT</text>
+            </g>
+
+            <!-- 中间橙色 FM-1 像素画 -->
+            <g transform="translate(340,34)">
+              <rect x="0" y="8" width="200" height="136" rx="14" fill="#d1562a" stroke="#1e1b1c" stroke-width="5"/>
+              <!-- 屏幕 -->
+              <rect x="52" y="24" width="54" height="50" rx="4" fill="#1e1b1c"/>
+              <rect x="58" y="30" width="42" height="38" fill="#2b4c59"/>
+              <rect x="64" y="42" width="30" height="4" fill="#5fd39f"/>
+              <rect x="64" y="52" width="20" height="4" fill="#f2c94c"/>
+              <!-- 旋钮 -->
+              <circle cx="24" cy="34" r="7" fill="#1e1b1c"/>
+              <circle cx="40" cy="34" r="7" fill="#1e1b1c"/>
+              <circle cx="24" cy="56" r="7" fill="#1e1b1c"/>
+              <circle cx="40" cy="56" r="7" fill="#1e1b1c"/>
+              <circle cx="122" cy="34" r="7" fill="#1e1b1c"/>
+              <circle cx="142" cy="34" r="7" fill="#1e1b1c"/>
+              <circle cx="162" cy="34" r="7" fill="#1e1b1c"/>
+              <circle cx="182" cy="34" r="7" fill="#1e1b1c"/>
+              <!-- 按钮区 -->
+              <rect x="116" y="52" width="68" height="22" rx="3" fill="#9c3c1b" stroke="#1e1b1c" stroke-width="2"/>
+              <!-- 琴键区 -->
+              <rect x="14" y="88" width="172" height="44" rx="5" fill="#9c3c1b" stroke="#1e1b1c" stroke-width="3"/>
+              <rect x="24" y="102" width="10" height="24" rx="2" fill="#4f1e0e"/>
+              <rect x="42" y="102" width="10" height="24" rx="2" fill="#4f1e0e"/>
+              <rect x="60" y="102" width="10" height="24" rx="2" fill="#4f1e0e"/>
+              <rect x="78" y="102" width="10" height="24" rx="2" fill="#4f1e0e"/>
+              <rect x="96" y="102" width="10" height="24" rx="2" fill="#4f1e0e"/>
+              <rect x="114" y="102" width="10" height="24" rx="2" fill="#4f1e0e"/>
+              <rect x="132" y="102" width="10" height="24" rx="2" fill="#4f1e0e"/>
+              <rect x="150" y="102" width="10" height="24" rx="2" fill="#4f1e0e"/>
+              <rect x="168" y="102" width="10" height="24" rx="2" fill="#4f1e0e"/>
+            </g>
+
+            <!-- 右侧两张卡带 -->
+            <g transform="translate(570,26)">
+              <rect x="0" y="16" width="118" height="128" rx="6" fill="#198d5e" stroke="#1e1b1c" stroke-width="4"/>
+              <rect x="14" y="34" width="90" height="62" rx="3" fill="#ffffff" stroke="#1e1b1c" stroke-width="3"/>
+              <path d="M24,72 Q42,46 58,64 T94,54" fill="none" stroke="#198d5e" stroke-width="5"/>
+              <text x="59" y="128" text-anchor="middle" font-family="monospace" font-size="16" font-weight="900" fill="#ffffff">AMB-1</text>
+            </g>
+            <g transform="translate(714,46)">
+              <rect x="0" y="16" width="118" height="128" rx="6" fill="#b86c14" stroke="#1e1b1c" stroke-width="4"/>
+              <rect x="14" y="34" width="90" height="62" rx="3" fill="#ffffff" stroke="#1e1b1c" stroke-width="3"/>
+              <rect x="24" y="50" width="14" height="28" fill="#b86c14"/>
+              <rect x="44" y="60" width="14" height="18" fill="#d1562a"/>
+              <rect x="64" y="46" width="14" height="32" fill="#f2c94c"/>
+              <rect x="84" y="56" width="14" height="22" fill="#1e1b1c"/>
+              <text x="59" y="128" text-anchor="middle" font-family="monospace" font-size="18" font-weight="900" fill="#ffffff">X0X</text>
+            </g>
+
+            <!-- 底部小箭头 -->
+            <text x="440" y="210" text-anchor="middle" font-family="monospace" font-size="15" font-weight="800" fill="#665e5b">1 台 FM-1 + 不同固件卡带 = 600+ 种全新乐器！</text>
+          </svg>
+        </div>
+
+        <div class="grid-3">
+          <div class="card accent-top top-cyan fw-card">
+            <div class="fw-screen">
+              <img src="./images/fw-sloop.webp" alt="SLOOP 固件像素屏幕截图" />
+            </div>
+            <span class="tag cyan">GROOVEBOX · 28.6k+ 安装</span>
+            <h3>SLOOP</h3>
+            <p>最火的“迷你编曲机”！3 条旋律轨 + 1 条鼓/采样轨，能边打节奏边加酷炫音效。</p>
+            <div class="fw-actions">
+              <a class="btn btn-cyan fw-btn" href="https://play.thefirmwarehub.com/?fw=sloop" target="_blank" rel="noopener">在线试玩 ▶</a>
+              <a class="btn btn-soft fw-btn" href="https://thefirmwarehub.com/firmware/sloop/" target="_blank" rel="noopener">详情 ↗</a>
+            </div>
+          </div>
+
+          <div class="card accent-top top-pink fw-card">
+            <div class="fw-screen">
+              <img src="./images/fw-jiant.png" alt="JIANT FM 固件像素屏幕截图" />
+            </div>
+            <span class="tag pink">GROOVEBOX · 18.5k+ 安装</span>
+            <h3>JIANT FM</h3>
+            <p>屏幕里住着 6 只彩色小生物，拧旋钮时声音和图案会一起跟着变！</p>
+            <div class="fw-actions">
+              <a class="btn btn-primary fw-btn" href="https://play.thefirmwarehub.com/?fw=jiant" target="_blank" rel="noopener">在线试玩 ▶</a>
+              <a class="btn btn-soft fw-btn" href="https://thefirmwarehub.com/firmware/jiant/" target="_blank" rel="noopener">详情 ↗</a>
+            </div>
+          </div>
+
+          <div class="card accent-top top-blue fw-card">
+            <div class="fw-screen">
+              <img src="./images/fw-skiff.webp" alt="Skiff 固件像素屏幕截图" />
+            </div>
+            <span class="tag blue">GROOVEBOX · 13.7k+ 安装</span>
+            <h3>Skiff</h3>
+            <p>6 条音轨 + 14 种声音引擎，适合想认真编一整首电子曲的小创作者。</p>
+            <div class="fw-actions">
+              <a class="btn btn-cyan fw-btn" href="https://illuminus5.github.io/skiff/try/" target="_blank" rel="noopener">在线试玩 ▶</a>
+              <a class="btn btn-soft fw-btn" href="https://thefirmwarehub.com/firmware/skiff/" target="_blank" rel="noopener">详情 ↗</a>
+            </div>
+          </div>
+
+          <div class="card accent-top top-ok fw-card">
+            <div class="fw-screen">
+              <img src="./images/fw-amb.webp" alt="AMB-1 固件像素屏幕截图" />
+            </div>
+            <span class="tag ok">AMBIENT · 8.2k+ 安装</span>
+            <h3>AMB-1</h3>
+            <p>温柔的“太空音乐机”，按键就会飘出像星空一样绵长放松的音乐。</p>
+            <div class="fw-actions">
+              <a class="btn btn-cyan fw-btn" href="https://charlesvestal.github.io/fm1-amb/emu/" target="_blank" rel="noopener">在线试玩 ▶</a>
+              <a class="btn btn-soft fw-btn" href="https://thefirmwarehub.com/firmware/amb/" target="_blank" rel="noopener">详情 ↗</a>
+            </div>
+          </div>
+
+          <div class="card accent-top top-orange fw-card">
+            <div class="fw-screen">
+              <img src="./images/fw-x0x.webp" alt="X0X 固件像素屏幕截图" />
+            </div>
+            <span class="tag orange">DRUM &amp; ACID · 5.3k+ 安装</span>
+            <h3>X0X</h3>
+            <p>经典的复古鼓机 + 酸味贝斯，一秒做出让人忍不住点头的电子节奏。</p>
+            <div class="fw-actions">
+              <a class="btn btn-cyan fw-btn" href="https://charlesvestal.github.io/fm1-x0x/emu/" target="_blank" rel="noopener">在线试玩 ▶</a>
+              <a class="btn btn-soft fw-btn" href="https://thefirmwarehub.com/firmware/x0x/" target="_blank" rel="noopener">详情 ↗</a>
+            </div>
+          </div>
+
+          <div class="card accent-top top-warn fw-card">
+            <div class="fw-screen contain">
+              <img src="./images/fw-coralflower.webp" alt="CoralFlower 固件像素屏幕截图" />
+            </div>
+            <span class="tag">CHORD</span>
+            <h3>CoralFlower</h3>
+            <p>按一个键就能弹出一整组好听的和弦，屏幕上还会慢慢开出一朵像素小花！</p>
+            <div class="fw-actions">
+              <a class="btn btn-cyan fw-btn" href="https://ficusficusov.github.io/CoralFlower/play/" target="_blank" rel="noopener">在线试玩 ▶</a>
+              <a class="btn btn-soft fw-btn" href="https://thefirmwarehub.com/firmware/coralflower/" target="_blank" rel="noopener">详情 ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- JIANT FM 在线试玩嵌入框 -->
+        <div class="embed-box">
+          <div class="embed-head">
+            <div>
+              <h3>不用刷机，直接在网页里试玩 JIANT FM</h3>
+              <p>首次加载模拟器需要几秒钟；如果浏览器限制无法页内运行，点右侧按钮新窗口打开即可。</p>
+            </div>
+            <a class="btn btn-cyan" href="https://play.thefirmwarehub.com/?fw=jiant" target="_blank" rel="noopener" style="padding: 8px 14px; font-size: 13px;">新窗口打开完整试玩 ↗</a>
+          </div>
+          <div class="embed-frame-wrap" id="jiant-embed-wrap">
+            <div class="embed-placeholder">
+              <img src="./images/fw-jiant.png" alt="JIANT FM 像素屏预览" />
+              <div style="font-size: 14px; opacity: 0.9;">点击下方按钮，在本页载入 <code>play.thefirmwarehub.com/?fw=jiant</code> 模拟器</div>
+              <button class="btn btn-primary" id="load-jiant-btn" type="button">▶ 在本页加载 JIANT FM 试玩</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 3D 打印定制件（已移到「4 种好玩打开方式」前面） -->
+    <section id="makerworld">
+      <div class="wrap">
+        <span class="eyebrow">3D PRINT CUSTOMS</span>
+        <h2 class="section-title">给它穿新衣服：3D 打印酷炫配件</h2>
+        <p class="section-lead">
+          如果家里或学校有 3D 打印机（或者找朋友代打），这些 MakerWorld 上的免费图纸能让 Liam 的小橙盒瞬间变帅、更好拧！
+        </p>
+
+        <div class="grid-2">
+          <article class="maker-card">
+            <div class="maker-img-wrap">
+              <img src="./images/3d-knob-set.png" alt="M-VAVE FM-1 10 款定制旋钮套装" />
+            </div>
+            <div class="maker-body">
+              <span class="maker-author">作者：ibrahim (@abrahamm) · MakerWorld</span>
+              <h3>M-VAVE FM-1 10 款定制旋钮套装</h3>
+              <p>包含 10 种风格的可定制旋钮帽，直接套在原装旋钮上、<strong>免胶水按压安装</strong>，还附带孔径测试环，方便调到刚刚好的松紧度。</p>
+              <a class="btn btn-soft" href="https://makerworld.com/en/models/3534967-m-vave-fm-1-knob-set-10-styles-custom-fit?from=search#profileId-4042266" target="_blank" rel="noopener">查看图纸 ↗</a>
+            </div>
+          </article>
+
+          <article class="maker-card">
+            <div class="maker-img-wrap">
+              <img src="./images/3d-sloop-caps.png" alt="橙色 FM-1 装上 Sloop 专属配色旋钮帽实拍图" />
+            </div>
+            <div class="maker-body">
+              <span class="maker-author">作者：Rico2k1 (@rico2ka) · MakerWorld</span>
+              <h3>Sloop 固件专属配色旋钮帽</h3>
+              <p>专为 <strong>Sloop 固件</strong>设计的 8 颗旋钮帽！4 颗蓝、绿、黄、橙配色和屏幕里的圆圈一一对应，一眼看懂哪个旋钮管什么参数！</p>
+              <a class="btn btn-soft" href="https://makerworld.com/en/models/3414918-sloop-knob-caps-for-the-m-vave-fm-1-sloop-firmware?from=search#profileId-3890348" target="_blank" rel="noopener">查看图纸 ↗</a>
+            </div>
+          </article>
+
+          <article class="maker-card">
+            <div class="maker-img-wrap">
+              <img src="./images/3d-smk25-bracket.png" alt="FM-1 与 SMK-25 MIDI 键盘合体支架实拍图" />
+            </div>
+            <div class="maker-body">
+              <span class="maker-author">作者：NES088 · MakerWorld</span>
+              <h3>FM-1 × SMK-25 键盘合体支架</h3>
+              <p>把小巧的 FM-1 稳稳架在 <strong>SMK-25</strong> MIDI 键盘正上方并微微倾斜，两台机器合二为一变成超酷的迷你工作站！</p>
+              <a class="btn btn-soft" href="https://makerworld.com/en/models/3623830-fm-1-to-smk-25-bracket?from=search#profileId-4163139" target="_blank" rel="noopener">查看图纸 ↗</a>
+            </div>
+          </article>
+
+          <article class="maker-card">
+            <div class="maker-img-wrap">
+              <img src="./images/3d-silver-surfer.png" alt="FM-1 Silver Surfer 桌面支架渲染图" />
+            </div>
+            <div class="maker-body">
+              <span class="maker-author">作者：chilln. · MakerWorld</span>
+              <h3>FM-1 “Silver Surfer” 桌面支架</h3>
+              <p>贴合机身曲线的卡扣式斜角支架，两侧留有传声孔不影响发声，背面还带一个<strong>小配件收纳仓</strong>，可以放线材或备用旋钮帽。</p>
+              <a class="btn btn-soft" href="https://makerworld.com/en/models/3832734-m-vave-fm-1-silver-surfer?from=search#profileId-4425642" target="_blank" rel="noopener">查看图纸 ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 大家怎么玩 -->
+    <section id="how-to-play">
+      <div class="wrap">
+        <span class="eyebrow ok">PLAY MODES</span>
+        <h2 class="section-title">4 种超好玩的打开方式</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>🎵 1. 随手弹旋律</h3>
+            <p>出门坐车、午休时间，直接打开自带小喇叭，用小琴键弹动画片主题曲，或者用 8 个旋钮把声音拧成“外星人说话”和“激光发射”。</p>
+          </div>
+          <div class="card">
+            <h3>🥁 2. 边打鼓边编曲</h3>
+            <p>刷上 <strong>SLOOP</strong> 或 <strong>X0X</strong> 固件，先铺一条“咚-哒-咚-哒”的鼓点，再叠上贝斯和闪烁的主旋律，Liam 一个人就能组成一支迷你乐队。</p>
+          </div>
+          <div class="card">
+            <h3>🌙 3. 睡前氛围制造机</h3>
+            <p>刷上 <strong>AMB-1</strong> 或 <strong>FRASIL</strong>，接上耳机，调一个慢悠悠的混响，自己造一段属于你的“雨夜 / 太空背景音”。</p>
+          </div>
+          <div class="card">
+            <h3>🎨 4. 收集酷炫“皮肤”和配件</h3>
+            <p>不仅能换软件固件，还能用 3D 打印给它换彩色旋钮帽、搭支架，把它改造成独一无二的桌面小装置！</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 怎么连接更好玩 -->
+    <section id="setup">
+      <div class="wrap">
+        <span class="eyebrow">SETUP &amp; GEAR</span>
+        <h2 class="section-title">怎么连接更好玩？先分清 3 个好朋友！</h2>
+        <p class="section-lead">
+          很多第一次玩合成器的小伙伴会分不清“合成器”和“MIDI 键盘”。用下面 3 张小卡片，一秒搞懂谁负责干什么：
+        </p>
+
+        <div class="grid-3">
+          <div class="card accent-top top-orange">
+            <span class="tag orange">声音工厂（大脑）</span>
+            <h3>合成器（M-VAVE FM-1）</h3>
+            <p>真正负责“制造声音、变音色、打节奏”的就是它。哪怕什么都不接，它自己打开开关就能响！</p>
+          </div>
+          <div class="card accent-top top-blue">
+            <span class="tag blue">琴键遥控器</span>
+            <h3>MIDI 键盘</h3>
+            <p><strong>它自己不会发出声音！</strong>你按下黑白键时，它会发一道“暗号”（MIDI 信号）告诉 FM-1：“现在弹 Do，按得很大力！”</p>
+          </div>
+          <div class="card accent-top top-cyan">
+            <span class="tag cyan">扩音大喇叭</span>
+            <h3>外置音箱 / 有线耳机</h3>
+            <p>FM-1 自带小喇叭声音偏小，接上音箱或耳机，声音才会变得浑厚、立体、更有震撼力！</p>
+          </div>
+        </div>
+
+        <!-- 8-bit 连线示意图 -->
+        <div class="visual-frame" style="background: #f8f5f0;">
+          <svg viewBox="0 0 880 190" shape-rendering="crispEdges" role="img" aria-label="MIDI 键盘连接到橙色 FM-1 再连接到外置音箱的像素示意图">
+            <!-- MIDI 键盘 -->
+            <g transform="translate(36,42)">
+              <rect x="0" y="0" width="210" height="92" rx="8" fill="#ffffff" stroke="#1e1b1c" stroke-width="4"/>
+              <rect x="14" y="14" width="182" height="16" rx="3" fill="#e6dfd2"/>
+              <rect x="16" y="40" width="18" height="40" fill="#fff" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="36" y="40" width="18" height="40" fill="#fff" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="56" y="40" width="18" height="40" fill="#fff" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="76" y="40" width="18" height="40" fill="#fff" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="96" y="40" width="18" height="40" fill="#fff" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="116" y="40" width="18" height="40" fill="#fff" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="136" y="40" width="18" height="40" fill="#fff" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="156" y="40" width="18" height="40" fill="#fff" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="176" y="40" width="18" height="40" fill="#fff" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="29" y="40" width="12" height="24" fill="#1e1b1c"/>
+              <rect x="49" y="40" width="12" height="24" fill="#1e1b1c"/>
+              <rect x="89" y="40" width="12" height="24" fill="#1e1b1c"/>
+              <rect x="109" y="40" width="12" height="24" fill="#1e1b1c"/>
+              <rect x="129" y="40" width="12" height="24" fill="#1e1b1c"/>
+              <rect x="169" y="40" width="12" height="24" fill="#1e1b1c"/>
+            </g>
+            <text x="141" y="160" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="800" fill="#1e1b1c">1. MIDI 键盘（发暗号）</text>
+
+            <!-- 箭头 1 -->
+            <line x1="258" y1="88" x2="322" y2="88" stroke="#2f73b5" stroke-width="5" stroke-dasharray="10 6"/>
+            <polygon points="320,76 340,88 320,100" fill="#2f73b5"/>
+            <text x="296" y="72" text-anchor="middle" font-family="monospace" font-size="12" font-weight="800" fill="#2f73b5">MIDI/蓝牙</text>
+
+            <!-- 橙色 FM-1 -->
+            <g transform="translate(348,30)">
+              <rect x="0" y="0" width="184" height="116" rx="12" fill="#d1562a" stroke="#1e1b1c" stroke-width="5"/>
+              <rect x="48" y="18" width="46" height="40" rx="4" fill="#1e1b1c"/>
+              <rect x="53" y="23" width="36" height="30" fill="#2b4c59"/>
+              <rect x="58" y="34" width="26" height="4" fill="#5fd39f"/>
+              <circle cx="22" cy="26" r="6" fill="#1e1b1c"/>
+              <circle cx="36" cy="26" r="6" fill="#1e1b1c"/>
+              <circle cx="22" cy="44" r="6" fill="#1e1b1c"/>
+              <circle cx="36" cy="44" r="6" fill="#1e1b1c"/>
+              <circle cx="110" cy="26" r="6" fill="#1e1b1c"/>
+              <circle cx="128" cy="26" r="6" fill="#1e1b1c"/>
+              <circle cx="146" cy="26" r="6" fill="#1e1b1c"/>
+              <circle cx="164" cy="26" r="6" fill="#1e1b1c"/>
+              <rect x="14" y="70" width="156" height="34" rx="4" fill="#9c3c1b" stroke="#1e1b1c" stroke-width="3"/>
+            </g>
+            <text x="440" y="168" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="800" fill="#d1562a">2. 橙色 FM-1（造声音）</text>
+
+            <!-- 箭头 2 -->
+            <line x1="544" y1="88" x2="608" y2="88" stroke="#0b8f92" stroke-width="5" stroke-dasharray="10 6"/>
+            <polygon points="606,76 626,88 606,100" fill="#0b8f92"/>
+            <text x="582" y="72" text-anchor="middle" font-family="monospace" font-size="12" font-weight="800" fill="#0b8f92">3.5mm 音频</text>
+
+            <!-- 音箱 + 耳机 -->
+            <g transform="translate(636,34)">
+              <rect x="0" y="0" width="94" height="108" rx="8" fill="#1e1b1c" stroke="#1e1b1c" stroke-width="4"/>
+              <circle cx="47" cy="30" r="16" fill="#3a3536" stroke="#f2c94c" stroke-width="3"/>
+              <circle cx="47" cy="74" r="24" fill="#3a3536" stroke="#0b8f92" stroke-width="4"/>
+              <circle cx="47" cy="74" r="8" fill="#0b8f92"/>
+              <g transform="translate(116,18)">
+                <path d="M12,56 L12,34 A34,34 0 0,1 80,34 L80,56" fill="none" stroke="#1e1b1c" stroke-width="7"/>
+                <rect x="4" y="48" width="18" height="34" rx="6" fill="#d94382" stroke="#1e1b1c" stroke-width="3"/>
+                <rect x="70" y="48" width="18" height="34" rx="6" fill="#d94382" stroke="#1e1b1c" stroke-width="3"/>
+              </g>
+            </g>
+            <text x="740" y="160" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="800" fill="#1e1b1c">3. 音箱 / 耳机（放大声）</text>
+          </svg>
+        </div>
+
+        <!-- 背面接口真机图 -->
+        <div class="visual-frame">
+          <img src="./images/fm1-orange-ports.webp" alt="橙色 M-VAVE FM-1 背面接口直视图" style="max-width: 720px; margin: 0 auto;" />
+          <div class="port-legend">
+            <div class="port-pill"><strong>3.5mm 插孔 ×2</strong>MIDI IN &amp; 耳机/音箱输出</div>
+            <div class="port-pill"><strong>USB Type-C</strong>充电 · 刷固件 · 连电脑</div>
+            <div class="port-pill"><strong>电源拨动开关</strong>往右一拨就开机</div>
+            <div class="port-pill"><strong>指示灯小孔</strong>查看充电与运行状态</div>
+          </div>
+          <div class="visual-cap">小提示：连电脑刷固件或录音时，记得用<strong>能传数据</strong>的 USB-C 线（别拿到只能充电的线）。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. 视频剧场 -->
+    <section id="videos">
+      <div class="wrap">
+        <span class="eyebrow pink">WATCH &amp; LISTEN</span>
+        <h2 class="section-title">视频剧场：看看大神们怎么玩！</h2>
+        <p class="section-lead">点开下面这些视频，看看全世界的玩家都用 FM-1 做出了什么神仙音乐。</p>
+
+        <h3 style="margin: 0 0 12px; font-size: 18px;">B 站视频（中文）</h3>
+        <div class="grid-4" style="margin-bottom: 28px;">
+          <a class="video-card" href="https://www.bilibili.com/video/BV1k4LX68Eyz/" target="_blank" rel="noopener">
+            <div>
+              <span class="video-platform bili">BILIBILI · #1</span>
+              <h4>B站视频 1</h4>
+              <p>BV1k4LX68Eyz</p>
+            </div>
+            <span class="video-cta">去 B 站观看 →</span>
+          </a>
+          <a class="video-card" href="https://www.bilibili.com/video/BV1V7J66QED2/" target="_blank" rel="noopener">
+            <div>
+              <span class="video-platform bili">BILIBILI · #2</span>
+              <h4>B站视频 2</h4>
+              <p>BV1V7J66QED2</p>
+            </div>
+            <span class="video-cta">去 B 站观看 →</span>
+          </a>
+          <a class="video-card" href="https://www.bilibili.com/video/BV1BC7G6VEKG/" target="_blank" rel="noopener">
+            <div>
+              <span class="video-platform bili">BILIBILI · #3</span>
+              <h4>B站视频 3</h4>
+              <p>BV1BC7G6VEKG</p>
+            </div>
+            <span class="video-cta">去 B 站观看 →</span>
+          </a>
+          <a class="video-card" href="https://www.bilibili.com/video/BV1jA1dzmETP/" target="_blank" rel="noopener">
+            <div>
+              <span class="video-platform bili">BILIBILI · #4</span>
+              <h4>B站视频 4</h4>
+              <p>BV1jA1dzmETP</p>
+            </div>
+            <span class="video-cta">去 B 站观看 →</span>
+          </a>
+        </div>
+
+        <h3 style="margin: 0 0 12px; font-size: 18px;">YouTube 视频（海外大神玩法）</h3>
+        <div class="grid-3">
+          <a class="video-card" href="https://www.youtube.com/watch?v=2puO1fV6Wi4" target="_blank" rel="noopener">
+            <div>
+              <span class="video-platform yt">YOUTUBE</span>
+              <h4>FM-1 社区固件红黑榜</h4>
+              <p>AudioPilz 测评并分级了各种好玩又奇特的社区固件。</p>
+            </div>
+            <span class="video-cta">打开视频 →</span>
+          </a>
+          <a class="video-card" href="https://www.youtube.com/watch?v=tzciSmq9adY" target="_blank" rel="noopener">
+            <div>
+              <span class="video-platform yt">YOUTUBE</span>
+              <h4>Sloop 固件实用上手教程</h4>
+              <p>手把手熟悉最火的 Sloop 固件操作、音色切换与存读档。</p>
+            </div>
+            <span class="video-cta">打开视频 →</span>
+          </a>
+          <a class="video-card" href="https://www.youtube.com/watch?v=uF-nBjOCtPU&list=PLED7eOeauVS0" target="_blank" rel="noopener">
+            <div>
+              <span class="video-platform yt">YOUTUBE</span>
+              <h4>FM-1 玩法演示与合集</h4>
+              <p>多条精彩 FM-1 演奏与功能展示视频播放列表。</p>
+            </div>
+            <span class="video-cta">打开播放列表 →</span>
+          </a>
+          <a class="video-card" href="https://www.youtube.com/watch?v=5MPWMOAaorg&list=RD5MPWMOAaorg&start_radio=1" target="_blank" rel="noopener">
+            <div>
+              <span class="video-platform yt">YOUTUBE</span>
+              <h4>Skiff 固件体验（6 轨 + 14 引擎）</h4>
+              <p>展示另一款超强编曲固件 Skiff 如何榨出更多潜力。</p>
+            </div>
+            <span class="video-cta">打开视频 →</span>
+          </a>
+          <a class="video-card" href="https://www.youtube.com/watch?v=VWpNbJ-RDuA&list=RD5MPWMOAaorg&index=3" target="_blank" rel="noopener">
+            <div>
+              <span class="video-platform yt">YOUTUBE</span>
+              <h4>翻弹《Running Up That Hill》</h4>
+              <p>FM-1 + Sloop 现场 Live Jam，巴掌大盒子也能超复古超燃！</p>
+            </div>
+            <span class="video-cta">打开视频 →</span>
+          </a>
+          <a class="video-card" href="https://www.youtube.com/watch?v=U9ZwaX9LVOw" target="_blank" rel="noopener">
+            <div>
+              <span class="video-platform yt">YOUTUBE</span>
+              <h4>FM-1 Sloop 深度展示</h4>
+              <p>Decimal 完整演示音轨布局、合成引擎、鼓机和效果器页面。</p>
+            </div>
+            <span class="video-cta">打开视频 →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. 跳转父母页 -->
+    <section>
+      <div class="wrap">
+        <div class="bridge-banner warn-bg">
+          <div>
+            <h3>爸爸妈妈看这里：刷固件 &amp; 避坑指南</h3>
+            <p>有些固件刷完后机器里会没有 <strong>Update</strong> 选项？别担心，去父母专属页看看怎么用电脑轻松刷回！</p>
+          </div>
+          <a class="btn btn-warn" href="./parents.html">前往「给爸妈看」→</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>专为 <strong>宁宇轩 Liam</strong> 编写的 M-VAVE FM-1 说明书 · 风格致敬 <a href="https://thefirmwarehub.com/" target="_blank" rel="noopener">The Firmware Hub</a></div>
+      <div>3D 打印模型版权归各自 MakerWorld 作者所有 · <a href="./fr/index.html" lang="fr">Version française (bientôt)</a></div>
+    </div>
+  </footer>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>

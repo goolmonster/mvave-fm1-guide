@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>给爸妈看 · M-VAVE FM-1 进阶与避坑指南</title>
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <div class="rainbow-bar"></div>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-badge">FM-1</span>
+        <span>宁宇轩 Liam 的声音魔法盒</span>
+      </a>
+
+      <nav class="nav-tabs" aria-label="页面切换">
+        <a class="nav-tab" href="./index.html">给 Liam 看</a>
+        <a class="nav-tab active parent-active" href="./parents.html">给爸妈看</a>
+      </nav>
+
+      <div class="nav-right">
+        <div class="lang-switch" aria-label="语言切换">
+          <a class="active" href="./parents.html">中文</a>
+          <span class="sep"></span>
+          <a href="./fr/index.html" lang="fr">FR</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 页头 -->
+    <section class="hero" style="padding-bottom: 34px;">
+      <div class="wrap">
+        <span class="eyebrow warn">PARENTS GUIDE · SAFE FLASHING &amp; TIPS</span>
+        <h1 class="hero-title" style="font-size: clamp(28px, 4.2vw, 42px);">
+          给爸爸妈妈的 <span style="color:var(--warn)">刷机避坑</span> 与共玩指南
+        </h1>
+        <p class="hero-desc">
+          这一页专门整理了陪 <strong>Liam（宁宇轩）</strong> 玩 M-VAVE FM-1 时最需要注意的安全细节：刷固件前怎么准备、万一刷完找不到 <code>Update</code> 菜单怎么用电脑救回，以及日常保护听力和添置配件的建议。
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-warn" href="#rescue">直达救砖步骤 ↓</a>
+          <a class="btn btn-cyan" href="https://thefirmwarehub.com/tools/rescue/" target="_blank" rel="noopener">The Firmware Hub 救砖页 ↗</a>
+          <a class="btn btn-soft" href="./index.html">← 回到给 Liam 看的页面</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. 三条安心原则 -->
+    <section>
+      <div class="wrap">
+        <span class="eyebrow ok">BEFORE YOU FLASH</span>
+        <h2 class="section-title">刷固件前，先记住这 3 条安心原则</h2>
+        <div class="grid-3">
+          <div class="card accent-top top-ok">
+            <h3>1. 浏览器 + 数据线</h3>
+            <p>打开 <a href="https://thefirmwarehub.com/" target="_blank" rel="noopener">The Firmware Hub</a> 请使用 <strong>Chrome 或 Edge</strong>，并用<strong>能传数据</strong>的 USB-C 线连接电脑（纯充电线无法识别）。刷机过程在本地完成，无需安装驱动。</p>
+          </div>
+          <div class="card accent-top top-cyan">
+            <h3>2. 先记下当前固件名</h3>
+            <p>开源固件均为全球社区开发者自制。如果 Liam 刚好捏出喜欢的音色或熟悉了某个界面，刷新的之前可以拍张照记下固件名称，方便以后随时刷回来。</p>
+          </div>
+          <div class="card accent-top top-orange">
+            <h3>3. 随时能回官方版本</h3>
+            <p>想恢复出厂状态非常简单：在 The Firmware Hub 的 <code>#official</code> 区域可一键刷回 <strong>官方 V15</strong>，或前往 <code>m-vave.com/download</code> 使用官方工具安装 V16。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 重点避坑：没有 Update 了怎么办 -->
+    <section id="rescue">
+      <div class="wrap">
+        <span class="eyebrow warn">IMPORTANT · TROUBLESHOOTING</span>
+        <h2 class="section-title">重点避坑：有些固件刷完后，没有 “Update” 选项了！</h2>
+
+        <div class="callout">
+          <h3>先别慌——这通常不是“变砖”！</h3>
+          <p>
+            部分第三方固件为了精简菜单或改造界面，刷进去之后你在机器屏幕上可能<strong>找不到原来的 <code>Update</code>（升级）入口</strong>，或者网页暂时识别不到设备。
+            但 FM-1 的芯片自带<strong>无法被擦除的底层下载模式（ROM Bootloader）</strong>，只要连到电脑上，绝大多数情况都能轻松刷回固件！
+          </p>
+        </div>
+
+        <div class="step-list">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <div>
+              <h3>尝试用快捷键强制进入升级 / 下载模式</h3>
+              <ul>
+                <li><strong>关机状态下</strong>，按住 <kbd>OCT−</kbd> 键再拨动电源开机，看看 Chrome / Edge 的 The Firmware Hub 能否重新识别设备。</li>
+                <li>如果当前刷的是 <strong>Felucca / SLOOP / Snoop37</strong> 系列固件，也可以尝试同时按住 <kbd>OCT−</kbd> + <kbd>OCT+</kbd> 键约 <strong>5 秒</strong> 进入下载模式。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <div>
+              <h3>连到电脑，用恢复工具刷回固件</h3>
+              <ul>
+                <li>用 USB-C 数据线将 FM-1 连到电脑（Windows / macOS / Linux 均可）。</li>
+                <li><strong>macOS 家长特别注意</strong>：电脑若弹窗提示“<em>此电脑不能读取您连接的磁盘</em>”（底层显示为 <code>WL82 UBOOT1.00</code>），请务必点击 <strong>“忽略（Ignore）”</strong>，<strong>千万不要点“初始化 / 格式化”！</strong></li>
+                <li>前往 <a href="https://thefirmwarehub.com/tools/rescue/" target="_blank" rel="noopener">thefirmwarehub.com/tools/rescue/</a> 选择适合的电脑端恢复工具，<strong>先做一次完整闪存备份</strong>，再写入你想恢复的 <code>.fwsc</code> 固件包或官方固件。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <div>
+              <h3>留意新批次硬件的闪存芯片差异</h3>
+              <p>
+                部分新批次（2026 年秋及之后）FM-1 使用了新版闪存芯片（<code>UC25HQ80</code>），如果刷入较老的固件，可能会出现无法保存、报错或网页升级失败。在 The Firmware Hub 挑选固件时，留意勾选支持新版芯片的筛选条件（<em>Saves on newer FM-1s</em>）即可避开这个问题。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin: 26px 0 12px; font-size: 18px;">常见电脑端救砖工具速查</h3>
+        <div class="grid-3">
+          <div class="card">
+            <span class="tag cyan">GUI 图形界面 · 推荐</span>
+            <h3>M-Flasher</h3>
+            <p>支持 Windows / macOS / Linux，界面直观，适合先备份再刷回固件。</p>
+          </div>
+          <div class="card">
+            <span class="tag blue">WIN / LINUX</span>
+            <h3>MvaveFM1Unbricker</h3>
+            <p>社区常用的芯片级救砖工具，在底层下载模式下重新写入固件。</p>
+          </div>
+          <div class="card">
+            <span class="tag ok">向导式 · WIN / ANDROID</span>
+            <h3>FM1 Recovery</h3>
+            <p>带一步步提示的恢复程序，适合不太熟悉命令行操作的家长。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 亲子共玩小建议 -->
+    <section>
+      <div class="wrap">
+        <span class="eyebrow pink">CO-PLAY TIPS</span>
+        <h2 class="section-title">给家长的亲子共玩小建议</h2>
+        <div class="grid-3">
+          <div class="card accent-top top-pink">
+            <h3>🎧 保护听力第一</h3>
+            <p>给 Liam 接耳机玩合成器时，建议先把 <strong>MASTER 主音量拧到最低</strong>，再慢慢调到舒适大小——有些电子音色和失真效果的音量变化比较突然。</p>
+          </div>
+          <div class="card accent-top top-ok">
+            <h3>🎯 从小目标开始</h3>
+            <p>不用第一天就研究复杂的“6 算子 FM 参数”。先陪他学会 <strong>换 3 个喜欢的音色 + 拧 2 个旋钮 + 按出一段小旋律</strong>，孩子就会超有成就感！</p>
+          </div>
+          <div class="card accent-top top-blue">
+            <h3>🛒 配件升级顺序</h3>
+            <p>如果以后慢慢添置外设，推荐顺序：<strong>① 有线耳机或桌面小音箱 → ② 入门 25 键 MIDI 键盘（如 SMK-25） → ③ 有兴趣再玩 3D 打印旋钮与支架</strong>。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 返回儿童页 -->
+    <section>
+      <div class="wrap">
+        <div class="bridge-banner">
+          <div>
+            <h3>准备好和 Liam 一起探索声音游乐场了吗？</h3>
+            <p>回到孩子主页面，一起按按迷你 FM 音效玩具、挑一个喜欢的固件卡带吧！</p>
+          </div>
+          <a class="btn btn-primary" href="./index.html">← 回到「给 Liam 看」</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>M-VAVE FM-1 家长进阶与避坑指南 · 工具信息以 <a href="https://thefirmwarehub.com/tools/rescue/" target="_blank" rel="noopener">The Firmware Hub</a> 最新说明为准</div>
+      <div><a href="./index.html">给 Liam 看</a> · <a href="./fr/index.html" lang="fr">Version française (bientôt)</a></div>
+    </div>
+  </footer>
+</body>
+</html>
