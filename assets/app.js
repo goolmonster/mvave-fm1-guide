@@ -1,12 +1,16 @@
-/* M-VAVE FM-1 页面轻交互：演示视频尽量默认开声播放 + 首次任意点击自动开声 */
+/* M-VAVE FM-1 : contrôle du son vidéo (tentative avec son, puis déblocage au premier clic) */
 (() => {
   document.addEventListener("DOMContentLoaded", () => {
     const video = document.getElementById("hero-demo-video");
     const soundBtn = document.getElementById("video-sound-btn");
     if (!video || !soundBtn) return;
 
+    const isFr = (document.documentElement.lang || "").toLowerCase().startsWith("fr");
+    const LABEL_UNMUTE = isFr ? "🔊 Activer le son" : "🔊 开启声音";
+    const LABEL_MUTE = isFr ? "🔇 Couper le son" : "🔇 静音";
+
     const updateBtn = () => {
-      soundBtn.textContent = video.muted ? "🔊 开启声音" : "🔇 静音";
+      soundBtn.textContent = video.muted ? LABEL_UNMUTE : LABEL_MUTE;
     };
 
     const tryAutoplayWithSound = async () => {
@@ -14,7 +18,6 @@
       try {
         await video.play();
       } catch (_) {
-        // 浏览器策略阻止带声自动播放时，先静音自动播放，并在用户首次点击页面时自动开声
         video.muted = true;
         video.play().catch(() => {});
         const unlockSound = (ev) => {

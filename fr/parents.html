@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pour les parents · Guide M-VAVE FM-1 &amp; dépannage</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <div class="rainbow-bar"></div>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-badge">FM-1</span>
+        <span>La boîte à sons de Liam</span>
+      </a>
+
+      <nav class="nav-tabs" aria-label="Navigation">
+        <a class="nav-tab" href="./index.html">Pour Liam</a>
+        <a class="nav-tab active parent-active" href="./parents.html">Pour les parents</a>
+      </nav>
+
+      <div class="nav-right">
+        <div class="lang-switch" aria-label="Langue">
+          <a href="../parents.html">中文</a>
+          <span class="sep"></span>
+          <a class="active" href="./parents.html" lang="fr">FR</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom: 34px;">
+      <div class="wrap">
+        <h1 class="hero-title" style="font-size: clamp(28px, 4.2vw, 42px);">
+          Guide <span style="color:var(--warn)">parents</span>&nbsp;: firmwares &amp; conseils pratiques
+        </h1>
+        <p class="hero-desc">
+          Cette page rassemble l'essentiel pour accompagner <strong>Liam</strong> en toute sérénité&nbsp;: précautions avant d'installer un firmware, que faire si le menu <code>Update</code> disparaît, protection auditive et idées d'accessoires.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-warn" href="#rescue">Procédure de récupération ↓</a>
+          <a class="btn btn-cyan" href="https://thefirmwarehub.com/tools/rescue/" target="_blank" rel="noopener">Outils de secours (Hub) ↗</a>
+          <a class="btn btn-soft" href="./index.html">← Retour à la page de Liam</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2 class="section-title">3 règles simples avant d'installer un firmware</h2>
+        <div class="grid-3">
+          <div class="card accent-top top-ok">
+            <h3>1. Chrome/Edge + câble data</h3>
+            <p>Ouvrez <a href="https://thefirmwarehub.com/" target="_blank" rel="noopener">The Firmware Hub</a> avec <strong>Chrome ou Edge</strong> et un câble USB-C <strong>compatible transfert de données</strong> (les câbles de charge seuls ne fonctionnent pas). Tout se passe localement, sans pilote à installer.</p>
+          </div>
+          <div class="card accent-top top-cyan">
+            <h3>2. Notez le firmware actuel</h3>
+            <p>Les firmwares open source sont créés par la communauté. Si Liam adore un son ou un menu particulier, prenez une photo du nom du firmware avant d'en essayer un nouveau.</p>
+          </div>
+          <div class="card accent-top top-orange">
+            <h3>3. Retour officiel toujours possible</h3>
+            <p>Vous pouvez revenir à tout moment à la version officielle <strong>V15</strong> dans la section <code>#official</code> de The Firmware Hub, ou installer la V16 via <code>m-vave.com/download</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rescue">
+      <div class="wrap">
+        <h2 class="section-title">Point d'attention&nbsp;: plus d'option «&nbsp;Update&nbsp;» après un flash&nbsp;!</h2>
+
+        <div class="callout">
+          <h3>Pas de panique — la machine n'est généralement pas «&nbsp;briquée&nbsp;»&nbsp;!</h3>
+          <p>
+            Certains firmwares tiers simplifient tellement les menus que l'option <code>Update</code> n'apparaît plus à l'écran.
+            Heureusement, la puce du FM-1 intègre un <strong>mode de téléchargement matériel ineffaçable (ROM Bootloader)</strong>&nbsp;: en le branchant sur un ordinateur, on peut presque toujours réinstaller un firmware.
+          </p>
+        </div>
+
+        <div class="step-list">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <div>
+              <h3>Forcer le mode mise à jour au démarrage</h3>
+              <ul>
+                <li><strong>Appareil éteint</strong>, maintenez la touche <kbd>OCT−</kbd> enfoncée tout en rallumant l'interrupteur, puis vérifiez si Chrome/Edge détecte le FM-1 sur The Firmware Hub.</li>
+                <li>Avec les firmwares de la famille <strong>Felucca / SLOOP / Snoop37</strong>, vous pouvez aussi maintenir <kbd>OCT−</kbd> + <kbd>OCT+</kbd> pendant <strong>5 secondes</strong>.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <div>
+              <h3>Restaurer depuis un ordinateur</h3>
+              <ul>
+                <li>Branchez le FM-1 à un ordinateur (Windows, macOS ou Linux) via un câble USB-C data.</li>
+                <li><strong>Attention sur macOS</strong>&nbsp;: si le Mac affiche «&nbsp;<em>Le disque que vous avez inséré n'est pas lisible</em>&nbsp;» (<code>WL82 UBOOT1.00</code>), cliquez impérativement sur <strong>«&nbsp;Ignorer&nbsp;»</strong> et <strong>ne cliquez jamais sur «&nbsp;Initialiser / Formater&nbsp;»</strong>.</li>
+                <li>Rendez-vous sur <a href="https://thefirmwarehub.com/tools/rescue/" target="_blank" rel="noopener">thefirmwarehub.com/tools/rescue/</a>, faites d'abord une <strong>sauvegarde complète</strong> de la mémoire flash, puis réécrivez le fichier <code>.fwsc</code> souhaité ou le firmware officiel.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <div>
+              <h3>Puce flash sur les séries récentes</h3>
+              <p>
+                Certains FM-1 produits à partir de l'automne 2026 utilisent une nouvelle puce mémoire (<code>UC25HQ80</code>). Les firmwares trop anciens peuvent empêcher la sauvegarde ou la mise à jour web. Sur The Firmware Hub, pensez à activer le filtre <em>Saves on newer FM-1s</em>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin: 26px 0 12px; font-size: 18px;">Outils de récupération courants</h3>
+        <div class="grid-3">
+          <div class="card">
+            <span class="tag cyan">INTERFACE GRAPHIQUE</span>
+            <h3>M-Flasher</h3>
+            <p>Windows / macOS / Linux. Interface claire, idéale pour sauvegarder puis restaurer un firmware.</p>
+          </div>
+          <div class="card">
+            <span class="tag blue">WIN / LINUX</span>
+            <h3>MvaveFM1Unbricker</h3>
+            <p>Utilitaire communautaire éprouvé pour réécrire la mémoire en mode bootloader.</p>
+          </div>
+          <div class="card">
+            <span class="tag ok">ASSISTÉ · WIN / ANDROID</span>
+            <h3>FM1 Recovery</h3>
+            <p>Outil guidé étape par étape, pratique si vous n'utilisez pas le terminal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2 class="section-title">Conseils pour jouer ensemble</h2>
+        <div class="grid-3">
+          <div class="card accent-top top-pink">
+            <h3>🎧 Protéger ses oreilles</h3>
+            <p>Avant de brancher un casque, baissez toujours le bouton <strong>MASTER</strong> au minimum puis remontez doucement&nbsp;: certains sons électroniques peuvent être soudainement forts.</p>
+          </div>
+          <div class="card accent-top top-ok">
+            <h3>🎯 Des petits objectifs simples</h3>
+            <p>Inutile d'expliquer la synthèse FM dès le premier jour. Commencez par <strong>choisir 3 sons préférés, tourner 2 boutons et jouer une courte mélodie</strong>&nbsp;!</p>
+          </div>
+          <div class="card accent-top top-blue">
+            <h3>🛒 Ordre d'équipement conseillé</h3>
+            <p>Si vous souhaitez compléter le setup plus tard&nbsp;: <strong>① un casque ou une petite enceinte → ② un clavier MIDI 25 touches (type SMK-25) → ③ des pièces imprimées en 3D</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="bridge-banner">
+          <div>
+            <h3>Prêts à explorer le terrain de jeu sonore avec Liam&nbsp;?</h3>
+            <p>Revenez à la page principale pour découvrir les firmwares, vidéos et accessoires 3D.</p>
+          </div>
+          <a class="btn btn-primary" href="./index.html">← Retour à «&nbsp;Pour Liam&nbsp;»</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>Guide parents M-VAVE FM-1 · Détails techniques à jour sur <a href="https://thefirmwarehub.com/tools/rescue/" target="_blank" rel="noopener">The Firmware Hub</a></div>
+      <div><a href="./index.html">Pour Liam</a> · <a href="../parents.html">中文版</a></div>
+    </div>
+  </footer>
+</body>
+</html>

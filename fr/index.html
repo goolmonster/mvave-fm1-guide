@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Version française · M-VAVE FM-1 pour Liam</title>
+  <title>La boîte à sons M-VAVE FM-1 de Liam</title>
   <link rel="stylesheet" href="../assets/styles.css" />
 </head>
 <body>
@@ -11,14 +11,14 @@
 
   <header class="site-header">
     <div class="nav-inner">
-      <a class="brand" href="../index.html">
+      <a class="brand" href="./index.html">
         <span class="brand-badge">FM-1</span>
-        <span>M-VAVE FM-1 · Liam</span>
+        <span>La boîte à sons de Liam</span>
       </a>
 
       <nav class="nav-tabs" aria-label="Navigation">
-        <a class="nav-tab" href="../index.html">给 Liam 看</a>
-        <a class="nav-tab" href="../parents.html">给爸妈看</a>
+        <a class="nav-tab active" href="./index.html">Pour Liam</a>
+        <a class="nav-tab" href="./parents.html">Pour les parents</a>
       </nav>
 
       <div class="nav-right">
@@ -32,21 +32,23 @@
   </header>
 
   <main>
+    <!-- 1. Hero -->
     <section class="hero">
       <div class="wrap">
         <div class="hero-grid">
           <div>
-            <h1 class="hero-title" style="font-size: clamp(30px, 4.4vw, 44px);">
-              La boîte à sons <span class="accent">M-VAVE FM-1</span> de Liam
+            <h1 class="hero-title">
+              Une <span class="accent">petite boîte orange</span>,<br />
+              des <span class="accent-pink">centaines d'instruments</span>&nbsp;!
             </h1>
             <p class="hero-desc">
-              Cette page est l'entrée dédiée à la version française du guide (pour Liam et ses parents).
-              La traduction complète — histoire, firmwares, branchements MIDI, vidéos et guide de dépannage pour les parents — sera ajoutée juste après validation de la version chinoise !
+              Salut <strong>Liam</strong>&nbsp;! Bienvenue dans le terrain de jeu musical de ton <strong>M-VAVE FM-1</strong>.
+              On dirait une mini console de jeu, mais c'est en fait un vrai <strong>synthétiseur de poche</strong>&nbsp;: tourne les boutons, appuie sur les touches et invente des sons dignes d'un jeu rétro, d'un film de science-fiction ou d'un morceau électro&nbsp;!
             </p>
             <div class="btn-row">
-              <a class="btn btn-primary" href="../index.html">← Voir la version chinoise</a>
-              <a class="btn btn-warn" href="../parents.html">Guide parents (CN)</a>
-              <a class="btn btn-cyan" href="https://thefirmwarehub.com/" target="_blank" rel="noopener">The Firmware Hub ↗</a>
+              <a class="btn btn-primary" href="https://thefirmwarehub.com/" target="_blank" rel="noopener">Choisir un firmware →</a>
+              <a class="btn" href="#how-to-play">Comment jouer</a>
+              <a class="btn btn-soft" href="./parents.html">Pour les parents ▸</a>
             </div>
           </div>
 
@@ -56,12 +58,580 @@
               <i style="background:#d94382"></i>
               <i style="background:#f2c94c"></i>
             </div>
-            <img src="../images/fm1-orange.png" alt="M-VAVE FM-1 orange" />
+            <img src="../images/fm1-orange.png" alt="Synthétiseur M-VAVE FM-1 orange vu de face" />
             <div class="hero-caption">
-              <span>POUR LIAM · 10 ANS</span>
-              <span>中文 / FRANÇAIS</span>
+              <span>27 TOUCHES · 8 BOUTONS · ÉCRAN COULEUR</span>
+              <span>~12H BATTERIE</span>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Vidéo démo locale 720p -->
+    <section id="demo-video" style="padding: 12px 0 42px; border-top: none;">
+      <div class="wrap">
+        <div class="video-hero-box">
+          <div class="video-hero-head">
+            <div class="video-hero-title">
+              <span class="video-rec-dot" aria-hidden="true"></span>
+              <span>Regarde d'abord ce que le FM-1 sait faire&nbsp;!</span>
+            </div>
+            <div class="video-hero-actions">
+              <button class="btn btn-primary" id="video-sound-btn" type="button" style="padding: 7px 14px; font-size: 13px;">🔊 Activer le son</button>
+              <a class="btn btn-soft" href="https://www.youtube.com/watch?v=EnmxVIorZfw" target="_blank" rel="noopener" style="padding: 7px 14px; font-size: 13px;">Vidéo originale ↗</a>
+            </div>
+          </div>
+          <div class="video-hero-frame">
+            <video id="hero-demo-video" src="../videos/hero-demo.mp4" autoplay loop playsinline controls preload="auto"></video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Histoire & succès + Mini dico -->
+    <section id="story">
+      <div class="wrap">
+        <h2 class="section-title">Son histoire&nbsp;: tout petit, déjà très célèbre</h2>
+        <p class="section-lead">
+          Dans les années 1980, un clavier légendaire appelé <strong>Yamaha DX7</strong> a créé les pianos électriques brillants et les sons métalliques qu'on entend dans plein de tubes, de dessins animés et de jeux vidéo. Le M-VAVE FM-1 cache cette même magie sonore dans une boîte qui tient dans la main… pour quelques dizaines d'euros seulement&nbsp;!
+        </p>
+
+        <div class="grid-4" style="margin-bottom: 24px;">
+          <div class="stat-card">
+            <div class="stat-num">635+</div>
+            <div class="stat-label">Firmwares de la communauté</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num cyan">6-OP</div>
+            <div class="stat-label">Moteur de synthèse FM classique</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num ok">~12H</div>
+            <div class="stat-label">D'autonomie sur batterie</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num pink">1 MIN</div>
+            <div class="stat-label">Pour changer de «&nbsp;cerveau&nbsp;»</div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card accent-top top-orange">
+            <h3>Pourquoi tout le monde l'adore&nbsp;?</h3>
+            <p>
+              Même avec son format mini, son haut-parleur intégré, son écran couleur et ses 27 touches en silicone, ce qui le rend fou, c'est qu'<strong>il peut changer de cerveau&nbsp;!</strong> Des musiciens et programmeurs du monde entier inventent gratuitement de nouveaux systèmes pour lui — une vraie «&nbsp;bataille de firmwares&nbsp;» hyper créative.
+            </p>
+          </div>
+          <div class="card accent-top top-cyan">
+            <h3>À quel point est-il populaire&nbsp;?</h3>
+            <p>
+              Sur <strong>The Firmware Hub</strong>, il existe déjà <strong>635 firmwares</strong> différents (dont <strong>624 open source</strong> installables en un clic depuis le navigateur). Le plus célèbre, <strong>SLOOP</strong>, a été installé plus de <strong>28&nbsp;000 fois</strong>, <strong>JIANT FM</strong> plus de 18&nbsp;000 fois, et <strong>Skiff</strong> plus de 13&nbsp;000 fois&nbsp;!
+            </p>
+          </div>
+        </div>
+
+        <div class="glossary">
+          <div class="glossary-item orange-bar">
+            <span class="glossary-term">Mini dico · 01</span>
+            <h4>C'est quoi la «&nbsp;synthèse FM à 6 opérateurs&nbsp;»&nbsp;?</h4>
+            <p>
+              Imagine <strong>6 petits haut-parleurs qui chantent</strong> (on les appelle des «&nbsp;opérateurs&nbsp;»). Ils ne font pas que jouer chacun dans leur coin&nbsp;: ils se poussent et se font vibrer les uns les autres. En travaillant ensemble, ils fabriquent un piano électrique cristallin, une cloche, une voix de robot ou le décollage d'une fusée&nbsp;!
+            </p>
+          </div>
+          <div class="glossary-item">
+            <span class="glossary-term">Mini dico · 02</span>
+            <h4>C'est quoi un «&nbsp;firmware&nbsp;»&nbsp;?</h4>
+            <p>
+              C'est le <strong>programme interne</strong> qui vit dans le cerveau de la machine et décide à quoi ressemble l'écran et ce que fait chaque bouton. Changer de firmware sur le FM-1, c'est exactement comme <strong>changer de cartouche sur une console de jeu</strong>&nbsp;: la boîte reste la même, mais elle se transforme instantanément en un tout nouvel instrument&nbsp;!
+            </p>
+          </div>
+        </div>
+
+        <div class="visual-frame">
+          <img src="../images/fm1-community-grass.png" alt="Plusieurs M-VAVE FM-1 personnalisés avec des coques et boutons imprimés en 3D" />
+          <div class="visual-cap">Des créations de la communauté&nbsp;: avec de nouvelles coques et des boutons colorés, chaque FM-1 devient unique.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Firmwares -->
+    <section id="firmwares">
+      <div class="wrap">
+        <h2 class="section-title">Une machine, plus de 600 instruments différents</h2>
+        <p class="section-lead">
+          Avec tes parents, ouvre <a href="https://thefirmwarehub.com/" target="_blank" rel="noopener"><strong>The Firmware Hub</strong></a> dans Chrome ou Edge, branche le câble USB et clique sur <strong>Install</strong>&nbsp;: en une minute environ, ton FM-1 est transformé&nbsp;! Tu peux même les tester dans le navigateur avant d'en choisir un.
+        </p>
+
+        <div class="visual-frame" style="background: #f8f5f0;">
+          <svg viewBox="0 0 880 230" shape-rendering="crispEdges" role="img" aria-label="Illustration pixel d'un FM-1 orange entouré de cartouches de firmwares colorées">
+            <g transform="translate(48,46)">
+              <rect x="0" y="16" width="118" height="128" rx="6" fill="#0b8f92" stroke="#1e1b1c" stroke-width="4"/>
+              <rect x="14" y="34" width="90" height="62" rx="3" fill="#ffffff" stroke="#1e1b1c" stroke-width="3"/>
+              <rect x="26" y="48" width="66" height="12" fill="#0b8f92"/>
+              <rect x="26" y="68" width="44" height="8" fill="#d5ccc0"/>
+              <text x="59" y="128" text-anchor="middle" font-family="monospace" font-size="18" font-weight="900" fill="#ffffff">SLOOP</text>
+              <polygon points="48,144 70,144 59,158" fill="#1e1b1c"/>
+            </g>
+            <g transform="translate(192,26)">
+              <rect x="0" y="16" width="118" height="128" rx="6" fill="#d94382" stroke="#1e1b1c" stroke-width="4"/>
+              <rect x="14" y="34" width="90" height="62" rx="3" fill="#ffffff" stroke="#1e1b1c" stroke-width="3"/>
+              <circle cx="44" cy="65" r="11" fill="#d94382"/>
+              <circle cx="74" cy="59" r="8" fill="#f2c94c"/>
+              <circle cx="70" cy="80" r="6" fill="#5cb8f5"/>
+              <text x="59" y="128" text-anchor="middle" font-family="monospace" font-size="16" font-weight="900" fill="#ffffff">JIANT</text>
+            </g>
+
+            <g transform="translate(340,34)">
+              <rect x="0" y="8" width="200" height="136" rx="14" fill="#d1562a" stroke="#1e1b1c" stroke-width="5"/>
+              <rect x="52" y="24" width="54" height="50" rx="4" fill="#1e1b1c"/>
+              <rect x="58" y="30" width="42" height="38" fill="#2b4c59"/>
+              <rect x="64" y="42" width="30" height="4" fill="#5fd39f"/>
+              <rect x="64" y="52" width="20" height="4" fill="#f2c94c"/>
+              <circle cx="24" cy="34" r="7" fill="#1e1b1c"/>
+              <circle cx="40" cy="34" r="7" fill="#1e1b1c"/>
+              <circle cx="24" cy="56" r="7" fill="#1e1b1c"/>
+              <circle cx="40" cy="56" r="7" fill="#1e1b1c"/>
+              <circle cx="122" cy="34" r="7" fill="#1e1b1c"/>
+              <circle cx="142" cy="34" r="7" fill="#1e1b1c"/>
+              <circle cx="162" cy="34" r="7" fill="#1e1b1c"/>
+              <circle cx="182" cy="34" r="7" fill="#1e1b1c"/>
+              <rect x="116" y="52" width="68" height="22" rx="3" fill="#9c3c1b" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="14" y="88" width="172" height="44" rx="5" fill="#9c3c1b" stroke="#1e1b1c" stroke-width="3"/>
+              <rect x="24" y="102" width="10" height="24" rx="2" fill="#4f1e0e"/>
+              <rect x="42" y="102" width="10" height="24" rx="2" fill="#4f1e0e"/>
+              <rect x="60" y="102" width="10" height="24" rx="2" fill="#4f1e0e"/>
+              <rect x="78" y="102" width="10" height="24" rx="2" fill="#4f1e0e"/>
+              <rect x="96" y="102" width="10" height="24" rx="2" fill="#4f1e0e"/>
+              <rect x="114" y="102" width="10" height="24" rx="2" fill="#4f1e0e"/>
+              <rect x="132" y="102" width="10" height="24" rx="2" fill="#4f1e0e"/>
+              <rect x="150" y="102" width="10" height="24" rx="2" fill="#4f1e0e"/>
+              <rect x="168" y="102" width="10" height="24" rx="2" fill="#4f1e0e"/>
+            </g>
+
+            <g transform="translate(570,26)">
+              <rect x="0" y="16" width="118" height="128" rx="6" fill="#198d5e" stroke="#1e1b1c" stroke-width="4"/>
+              <rect x="14" y="34" width="90" height="62" rx="3" fill="#ffffff" stroke="#1e1b1c" stroke-width="3"/>
+              <path d="M24,72 Q42,46 58,64 T94,54" fill="none" stroke="#198d5e" stroke-width="5"/>
+              <text x="59" y="128" text-anchor="middle" font-family="monospace" font-size="16" font-weight="900" fill="#ffffff">AMB-1</text>
+            </g>
+            <g transform="translate(714,46)">
+              <rect x="0" y="16" width="118" height="128" rx="6" fill="#b86c14" stroke="#1e1b1c" stroke-width="4"/>
+              <rect x="14" y="34" width="90" height="62" rx="3" fill="#ffffff" stroke="#1e1b1c" stroke-width="3"/>
+              <rect x="24" y="50" width="14" height="28" fill="#b86c14"/>
+              <rect x="44" y="60" width="14" height="18" fill="#d1562a"/>
+              <rect x="64" y="46" width="14" height="32" fill="#f2c94c"/>
+              <rect x="84" y="56" width="14" height="22" fill="#1e1b1c"/>
+              <text x="59" y="128" text-anchor="middle" font-family="monospace" font-size="18" font-weight="900" fill="#ffffff">X0X</text>
+            </g>
+
+            <text x="440" y="210" text-anchor="middle" font-family="monospace" font-size="15" font-weight="800" fill="#665e5b">1 FM-1 + une cartouche de firmware = 600+ instruments&nbsp;!</text>
+          </svg>
+        </div>
+
+        <div class="grid-3">
+          <div class="card accent-top top-cyan fw-card">
+            <div class="fw-screen">
+              <img src="../images/fw-sloop.webp" alt="Capture d'écran du firmware SLOOP" />
+            </div>
+            <span class="tag cyan">GROOVEBOX · 28,6k+ installs</span>
+            <h3>SLOOP</h3>
+            <p>La mini boîte à rythmes la plus populaire&nbsp;! 3 pistes mélodiques + 1 piste batterie/échantillons avec effets en direct.</p>
+            <div class="fw-actions">
+              <a class="btn btn-cyan fw-btn" href="https://play.thefirmwarehub.com/?fw=sloop" target="_blank" rel="noopener">Essayer ▶</a>
+              <a class="btn btn-soft fw-btn" href="https://thefirmwarehub.com/firmware/sloop/" target="_blank" rel="noopener">Détails ↗</a>
+            </div>
+          </div>
+
+          <div class="card accent-top top-pink fw-card">
+            <div class="fw-screen">
+              <img src="../images/fw-jiant.png" alt="Capture d'écran du firmware JIANT FM" />
+            </div>
+            <span class="tag pink">GROOVEBOX · 18,5k+ installs</span>
+            <h3>JIANT FM</h3>
+            <p>Six petites créatures colorées vivent dans l'écran&nbsp;: tourne les boutons pour transformer le son et l'image ensemble&nbsp;!</p>
+            <div class="fw-actions">
+              <a class="btn btn-primary fw-btn" href="https://play.thefirmwarehub.com/?fw=jiant" target="_blank" rel="noopener">Essayer ▶</a>
+              <a class="btn btn-soft fw-btn" href="https://thefirmwarehub.com/firmware/jiant/" target="_blank" rel="noopener">Détails ↗</a>
+            </div>
+          </div>
+
+          <div class="card accent-top top-blue fw-card">
+            <div class="fw-screen">
+              <img src="../images/fw-skiff.webp" alt="Capture d'écran du firmware Skiff" />
+            </div>
+            <span class="tag blue">GROOVEBOX · 13,7k+ installs</span>
+            <h3>Skiff</h3>
+            <p>6 pistes et 14 moteurs sonores pour composer de vrais morceaux électroniques complets.</p>
+            <div class="fw-actions">
+              <a class="btn btn-cyan fw-btn" href="https://illuminus5.github.io/skiff/try/" target="_blank" rel="noopener">Essayer ▶</a>
+              <a class="btn btn-soft fw-btn" href="https://thefirmwarehub.com/firmware/skiff/" target="_blank" rel="noopener">Détails ↗</a>
+            </div>
+          </div>
+
+          <div class="card accent-top top-ok fw-card">
+            <div class="fw-screen">
+              <img src="../images/fw-amb.webp" alt="Capture d'écran du firmware AMB-1" />
+            </div>
+            <span class="tag ok">AMBIENT · 8,2k+ installs</span>
+            <h3>AMB-1</h3>
+            <p>Une machine à musique spatiale tout en douceur&nbsp;: chaque note flotte comme un ciel étoilé.</p>
+            <div class="fw-actions">
+              <a class="btn btn-cyan fw-btn" href="https://charlesvestal.github.io/fm1-amb/emu/" target="_blank" rel="noopener">Essayer ▶</a>
+              <a class="btn btn-soft fw-btn" href="https://thefirmwarehub.com/firmware/amb/" target="_blank" rel="noopener">Détails ↗</a>
+            </div>
+          </div>
+
+          <div class="card accent-top top-orange fw-card">
+            <div class="fw-screen">
+              <img src="../images/fw-x0x.webp" alt="Capture d'écran du firmware X0X" />
+            </div>
+            <span class="tag orange">DRUM &amp; ACID · 5,3k+ installs</span>
+            <h3>X0X</h3>
+            <p>Boîte à rythmes rétro + basse acid pour fabriquer en un clin d'œil des grooves ultra entraînants.</p>
+            <div class="fw-actions">
+              <a class="btn btn-cyan fw-btn" href="https://charlesvestal.github.io/fm1-x0x/emu/" target="_blank" rel="noopener">Essayer ▶</a>
+              <a class="btn btn-soft fw-btn" href="https://thefirmwarehub.com/firmware/x0x/" target="_blank" rel="noopener">Détails ↗</a>
+            </div>
+          </div>
+
+          <div class="card accent-top top-warn fw-card">
+            <div class="fw-screen contain">
+              <img src="../images/fw-coralflower.webp" alt="Capture d'écran du firmware CoralFlower" />
+            </div>
+            <span class="tag">CHORD</span>
+            <h3>CoralFlower</h3>
+            <p>Appuie sur une seule touche pour jouer un bel accord entier pendant qu'une fleur en pixels pousse à l'écran&nbsp;!</p>
+            <div class="fw-actions">
+              <a class="btn btn-cyan fw-btn" href="https://ficusficusov.github.io/CoralFlower/play/" target="_blank" rel="noopener">Essayer ▶</a>
+              <a class="btn btn-soft fw-btn" href="https://thefirmwarehub.com/firmware/coralflower/" target="_blank" rel="noopener">Détails ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="embed-box">
+          <div class="embed-head">
+            <div>
+              <h3>Essayer JIANT FM directement dans la page</h3>
+              <p>Le simulateur peut mettre quelques secondes à démarrer ; s'il est bloqué par ton navigateur, ouvre-le dans un nouvel onglet.</p>
+            </div>
+            <a class="btn btn-cyan" href="https://play.thefirmwarehub.com/?fw=jiant" target="_blank" rel="noopener" style="padding: 8px 14px; font-size: 13px;">Ouvrir en plein écran ↗</a>
+          </div>
+          <div class="embed-frame-wrap" id="jiant-embed-wrap">
+            <iframe
+              src="https://play.thefirmwarehub.com/?fw=jiant"
+              title="Simulateur en ligne JIANT FM"
+              allow="midi; autoplay; cross-origin-isolated"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Accessoires 3D -->
+    <section id="makerworld">
+      <div class="wrap">
+        <h2 class="section-title">Un nouveau look&nbsp;: accessoires imprimés en 3D</h2>
+        <p class="section-lead">
+          Si vous avez une imprimante 3D à la maison ou à l'école, ces modèles gratuits sur MakerWorld rendent ton FM-1 encore plus stylé et agréable à tourner&nbsp;!
+        </p>
+
+        <div class="grid-2">
+          <article class="maker-card">
+            <div class="maker-img-wrap">
+              <img src="../images/3d-knob-set.png" alt="Lot de 10 boutons personnalisés pour M-VAVE FM-1" />
+            </div>
+            <div class="maker-body">
+              <h3>Lot de 10 styles de boutons sur mesure</h3>
+              <p>10 formes de capuchons à emboîter directement sur les boutons d'origine (<strong>sans colle</strong>), avec un anneau de test pour régler l'ajustement parfait.</p>
+              <a class="btn btn-soft" href="https://makerworld.com/en/models/3534967-m-vave-fm-1-knob-set-10-styles-custom-fit?from=search#profileId-4042266" target="_blank" rel="noopener">Voir le modèle ↗</a>
+            </div>
+          </article>
+
+          <article class="maker-card">
+            <div class="maker-img-wrap">
+              <img src="../images/3d-sloop-caps.png" alt="FM-1 orange avec capuchons de boutons colorés Sloop" />
+            </div>
+            <div class="maker-body">
+              <h3>Capuchons colorés spéciaux Sloop</h3>
+              <p>8 capuchons pensés pour le firmware <strong>Sloop</strong>&nbsp;! 4 boutons bleu, vert, jaune et orange assortis aux cercles de l'écran pour comprendre d'un coup d'œil quel bouton fait quoi.</p>
+              <a class="btn btn-soft" href="https://makerworld.com/en/models/3414918-sloop-knob-caps-for-the-m-vave-fm-1-sloop-firmware?from=search#profileId-3890348" target="_blank" rel="noopener">Voir le modèle ↗</a>
+            </div>
+          </article>
+
+          <article class="maker-card">
+            <div class="maker-img-wrap">
+              <img src="../images/3d-smk25-bracket.png" alt="Support combiné FM-1 et clavier MIDI SMK-25" />
+            </div>
+            <div class="maker-body">
+              <h3>Support duo FM-1 × SMK-25</h3>
+              <p>Fixe ton FM-1 incliné juste au-dessus du clavier MIDI <strong>SMK-25</strong>&nbsp;: les deux appareils forment ensemble une mini station musicale super propre&nbsp;!</p>
+              <a class="btn btn-soft" href="https://makerworld.com/en/models/3623830-fm-1-to-smk-25-bracket?from=search#profileId-4163139" target="_blank" rel="noopener">Voir le modèle ↗</a>
+            </div>
+          </article>
+
+          <article class="maker-card">
+            <div class="maker-img-wrap">
+              <img src="../images/3d-silver-surfer.png" alt="Support de bureau Silver Surfer pour FM-1" />
+            </div>
+            <div class="maker-body">
+              <h3>Support de bureau «&nbsp;Silver Surfer&nbsp;»</h3>
+              <p>Un support incliné sculpté autour du FM-1, avec des ouvertures pour laisser passer le son et un <strong>petit rangement à l'arrière</strong> pour les câbles ou boutons.</p>
+              <a class="btn btn-soft" href="https://makerworld.com/en/models/3832734-m-vave-fm-1-silver-surfer?from=search#profileId-4425642" target="_blank" rel="noopener">Voir le modèle ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Comment jouer -->
+    <section id="how-to-play">
+      <div class="wrap">
+        <h2 class="section-title">4 façons géniales de jouer avec</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>🎵 1. Improviser des mélodies partout</h3>
+            <p>En voyage ou pendant la pause, allume le haut-parleur intégré pour jouer des thèmes de jeux vidéo ou transformer le son en «&nbsp;robot qui parle&nbsp;» et en «&nbsp;rayon laser&nbsp;».</p>
+          </div>
+          <div class="card">
+            <h3>🥁 2. Créer un groupe tout seul</h3>
+            <p>Installe <strong>SLOOP</strong> ou <strong>X0X</strong>, pose une boucle de batterie «&nbsp;boum-tchak&nbsp;», ajoute une basse puis une mélodie scintillante&nbsp;: te voilà chef d'orchestre&nbsp;!</p>
+          </div>
+          <div class="card">
+            <h3>🌙 3. Fabriquer des ambiances avant de dormir</h3>
+            <p>Avec <strong>AMB-1</strong> ou <strong>FRASIL</strong> et un casque, crée tes propres sons de pluie, de forêt magique ou de station spatiale.</p>
+          </div>
+          <div class="card">
+            <h3>📱 4. Sampler avec un smartphone&nbsp;!</h3>
+            <p>Grâce à une <strong>appli mobile + un firmware spécial</strong> de la communauté, branche le FM-1 sur un téléphone pour enregistrer les sons de la vraie vie (claquements de mains, gouttes d'eau, voix) et les jouer comme un instrument&nbsp;!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Branchements -->
+    <section id="setup">
+      <div class="wrap">
+        <h2 class="section-title">Comment le brancher&nbsp;? Les 3 amis à connaître</h2>
+        <p class="section-lead">
+          On confond souvent «&nbsp;synthétiseur&nbsp;» et «&nbsp;clavier MIDI&nbsp;». Voici en 3 cartes ultra simples le rôle de chacun&nbsp;:
+        </p>
+
+        <div class="grid-3">
+          <div class="card accent-top top-orange">
+            <span class="tag orange">Usine à sons (le cerveau)</span>
+            <h3>Synthétiseur (M-VAVE FM-1)</h3>
+            <p>C'est lui qui fabrique vraiment les sons, change les timbres et joue le rythme. Même tout seul, il fonctionne et fait de la musique&nbsp;!</p>
+          </div>
+          <div class="card accent-top top-blue">
+            <span class="tag blue">Télécommande musicale</span>
+            <h3>Clavier MIDI</h3>
+            <p><strong>Il ne produit aucun son tout seul&nbsp;!</strong> Quand tu appuies sur ses touches, il envoie juste des messages (signaux MIDI) au FM-1&nbsp;: «&nbsp;joue un Do bien fort&nbsp;!&nbsp;»</p>
+          </div>
+          <div class="card accent-top top-cyan">
+            <span class="tag cyan">Haut-parleur puissant</span>
+            <h3>Enceinte externe ou casque</h3>
+            <p>Le petit haut-parleur intégré est pratique, mais avec une enceinte ou un casque, les basses et les effets deviennent beaucoup plus riches&nbsp;!</p>
+          </div>
+        </div>
+
+        <div class="visual-frame" style="background: #f8f5f0;">
+          <svg viewBox="0 0 880 190" shape-rendering="crispEdges" role="img" aria-label="Schéma de branchement : clavier MIDI vers FM-1 orange puis vers enceinte et casque">
+            <g transform="translate(36,42)">
+              <rect x="0" y="0" width="210" height="92" rx="8" fill="#ffffff" stroke="#1e1b1c" stroke-width="4"/>
+              <rect x="14" y="14" width="182" height="16" rx="3" fill="#e6dfd2"/>
+              <rect x="16" y="40" width="18" height="40" fill="#fff" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="36" y="40" width="18" height="40" fill="#fff" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="56" y="40" width="18" height="40" fill="#fff" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="76" y="40" width="18" height="40" fill="#fff" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="96" y="40" width="18" height="40" fill="#fff" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="116" y="40" width="18" height="40" fill="#fff" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="136" y="40" width="18" height="40" fill="#fff" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="156" y="40" width="18" height="40" fill="#fff" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="176" y="40" width="18" height="40" fill="#fff" stroke="#1e1b1c" stroke-width="2"/>
+              <rect x="29" y="40" width="12" height="24" fill="#1e1b1c"/>
+              <rect x="49" y="40" width="12" height="24" fill="#1e1b1c"/>
+              <rect x="89" y="40" width="12" height="24" fill="#1e1b1c"/>
+              <rect x="109" y="40" width="12" height="24" fill="#1e1b1c"/>
+              <rect x="129" y="40" width="12" height="24" fill="#1e1b1c"/>
+              <rect x="169" y="40" width="12" height="24" fill="#1e1b1c"/>
+            </g>
+            <text x="141" y="160" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="800" fill="#1e1b1c">1. Clavier MIDI (envoie les notes)</text>
+
+            <line x1="258" y1="88" x2="322" y2="88" stroke="#2f73b5" stroke-width="5" stroke-dasharray="10 6"/>
+            <polygon points="320,76 340,88 320,100" fill="#2f73b5"/>
+            <text x="296" y="72" text-anchor="middle" font-family="monospace" font-size="12" font-weight="800" fill="#2f73b5">MIDI/BLE</text>
+
+            <g transform="translate(348,30)">
+              <rect x="0" y="0" width="184" height="116" rx="12" fill="#d1562a" stroke="#1e1b1c" stroke-width="5"/>
+              <rect x="48" y="18" width="46" height="40" rx="4" fill="#1e1b1c"/>
+              <rect x="53" y="23" width="36" height="30" fill="#2b4c59"/>
+              <rect x="58" y="34" width="26" height="4" fill="#5fd39f"/>
+              <circle cx="22" cy="26" r="6" fill="#1e1b1c"/>
+              <circle cx="36" cy="26" r="6" fill="#1e1b1c"/>
+              <circle cx="22" cy="44" r="6" fill="#1e1b1c"/>
+              <circle cx="36" cy="44" r="6" fill="#1e1b1c"/>
+              <circle cx="110" cy="26" r="6" fill="#1e1b1c"/>
+              <circle cx="128" cy="26" r="6" fill="#1e1b1c"/>
+              <circle cx="146" cy="26" r="6" fill="#1e1b1c"/>
+              <circle cx="164" cy="26" r="6" fill="#1e1b1c"/>
+              <rect x="14" y="70" width="156" height="34" rx="4" fill="#9c3c1b" stroke="#1e1b1c" stroke-width="3"/>
+            </g>
+            <text x="440" y="168" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="800" fill="#d1562a">2. FM-1 orange (crée le son)</text>
+
+            <line x1="544" y1="88" x2="608" y2="88" stroke="#0b8f92" stroke-width="5" stroke-dasharray="10 6"/>
+            <polygon points="606,76 626,88 606,100" fill="#0b8f92"/>
+            <text x="582" y="72" text-anchor="middle" font-family="monospace" font-size="12" font-weight="800" fill="#0b8f92">Audio 3,5mm</text>
+
+            <g transform="translate(636,34)">
+              <rect x="0" y="0" width="94" height="108" rx="8" fill="#1e1b1c" stroke="#1e1b1c" stroke-width="4"/>
+              <circle cx="47" cy="30" r="16" fill="#3a3536" stroke="#f2c94c" stroke-width="3"/>
+              <circle cx="47" cy="74" r="24" fill="#3a3536" stroke="#0b8f92" stroke-width="4"/>
+              <circle cx="47" cy="74" r="8" fill="#0b8f92"/>
+              <g transform="translate(116,18)">
+                <path d="M12,56 L12,34 A34,34 0 0,1 80,34 L80,56" fill="none" stroke="#1e1b1c" stroke-width="7"/>
+                <rect x="4" y="48" width="18" height="34" rx="6" fill="#d94382" stroke="#1e1b1c" stroke-width="3"/>
+                <rect x="70" y="48" width="18" height="34" rx="6" fill="#d94382" stroke="#1e1b1c" stroke-width="3"/>
+              </g>
+            </g>
+            <text x="740" y="160" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="800" fill="#1e1b1c">3. Enceinte / casque (amplifie)</text>
+          </svg>
+        </div>
+
+        <div class="visual-frame">
+          <img src="../images/fm1-orange-ports.webp" alt="Face arrière et connectique du M-VAVE FM-1 orange" style="max-width: 720px; margin: 0 auto;" />
+          <div class="port-legend">
+            <div class="port-pill"><strong>Prises 3,5mm ×2</strong>MIDI IN &amp; sortie casque/enceinte</div>
+            <div class="port-pill"><strong>USB Type-C</strong>Charge · firmwares · ordinateur</div>
+            <div class="port-pill"><strong>Interrupteur</strong>Pousse à droite pour allumer</div>
+            <div class="port-pill"><strong>Voyant LED</strong>État de charge et d'activité</div>
+          </div>
+          <div class="visual-cap">Astuce&nbsp;: utilise un câble USB-C <strong>compatible données</strong> pour relier le FM-1 à un ordinateur (pas un câble de charge simple).</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Vidéos -->
+    <section id="videos">
+      <div class="wrap">
+        <h2 class="section-title">Vidéos&nbsp;: ce que font les autres joueurs</h2>
+        <p class="section-lead">Découvre en vidéo les morceaux, astuces et firmwares les plus fous créés sur le FM-1.</p>
+
+        <h3 style="margin: 0 0 12px; font-size: 18px;">Bilibili (en chinois)</h3>
+        <div class="grid-3" style="margin-bottom: 28px;">
+          <a class="video-card" href="https://www.bilibili.com/video/BV1k4LX68Eyz/" target="_blank" rel="noopener">
+            <div>
+              <div class="video-thumb"><img src="../images/thumbs/bili-BV1k4LX68Eyz.jpg" alt="Tutoriel FM-1 façon Yamaha DX7" /></div>
+              <span class="video-platform bili">BILIBILI · 汪叔聊编曲</span>
+              <h4>【编曲硬件】把雅马哈DX7电钢音色装进口袋？M-VAVE FM-1合成器教程</h4>
+            </div>
+            <span class="video-cta">Regarder sur Bilibili →</span>
+          </a>
+          <a class="video-card" href="https://www.bilibili.com/video/BV1V7J66QED2/" target="_blank" rel="noopener">
+            <div>
+              <div class="video-thumb"><img src="../images/thumbs/bili-BV1V7J66QED2.jpg" alt="Tutoriel SLOOP sans solfège" /></div>
+              <span class="video-platform bili">BILIBILI · OREZcn</span>
+              <h4>FM1第三方固件SLOOP零乐理教程_第一期</h4>
+            </div>
+            <span class="video-cta">Regarder sur Bilibili →</span>
+          </a>
+          <a class="video-card" href="https://www.bilibili.com/video/BV1BC7G6VEKG/" target="_blank" rel="noopener">
+            <div>
+              <div class="video-thumb"><img src="../images/thumbs/bili-BV1BC7G6VEKG.jpg" alt="Test et écoute du M-VAVE FM-1" /></div>
+              <span class="video-platform bili">BILIBILI · dgy18787</span>
+              <h4>M-VAVE FM-1 试听、体验和测评：超好玩的掌上合成器</h4>
+            </div>
+            <span class="video-cta">Regarder sur Bilibili →</span>
+          </a>
+          <a class="video-card" href="https://www.bilibili.com/video/BV1jA1dzmETP/" target="_blank" rel="noopener">
+            <div>
+              <div class="video-thumb"><img src="../images/thumbs/bili-BV1jA1dzmETP.jpg" alt="Reprise Zelda Song of Storms sur FM-1" /></div>
+              <span class="video-platform bili">BILIBILI · 一睿君</span>
+              <h4>塞尔达时之笛 song of storms 风暴之歌 m-vave fm1 Cover</h4>
+            </div>
+            <span class="video-cta">Regarder sur Bilibili →</span>
+          </a>
+        </div>
+
+        <h3 style="margin: 0 0 12px; font-size: 18px;">YouTube</h3>
+        <div class="grid-3">
+          <a class="video-card" href="https://www.youtube.com/watch?v=PWU4ReHM81I" target="_blank" rel="noopener">
+            <div>
+              <div class="video-thumb"><img src="../images/thumbs/yt-PWU4ReHM81I.jpg" alt="Un vrai sampler pour FM-1 avec une appli mobile" /></div>
+              <span class="video-platform yt">YOUTUBE · NOUVEAU</span>
+              <h4>Un vrai sampler pour FM-1 grâce au téléphone&nbsp;!</h4>
+              <p>Appli mobile + firmware pour enregistrer des sons du quotidien et les jouer sur le FM-1.</p>
+            </div>
+            <span class="video-cta">Ouvrir la vidéo →</span>
+          </a>
+          <a class="video-card" href="https://www.youtube.com/watch?v=2puO1fV6Wi4" target="_blank" rel="noopener">
+            <div>
+              <div class="video-thumb"><img src="../images/thumbs/yt-2puO1fV6Wi4.jpg" alt="Classement des firmwares FM-1" /></div>
+              <span class="video-platform yt">YOUTUBE</span>
+              <h4>Le classement des firmwares FM-1</h4>
+              <p>AudioPilz teste et classe les meilleurs (et les plus étranges) firmwares de la communauté.</p>
+            </div>
+            <span class="video-cta">Ouvrir la vidéo →</span>
+          </a>
+          <a class="video-card" href="https://www.youtube.com/watch?v=tzciSmq9adY" target="_blank" rel="noopener">
+            <div>
+              <div class="video-thumb"><img src="../images/thumbs/yt-tzciSmq9adY.jpg" alt="Tutoriel SLOOP" /></div>
+              <span class="video-platform yt">YOUTUBE</span>
+              <h4>Tutoriel pratique du firmware Sloop</h4>
+              <p>Apprendre pas à pas les pistes, les sons et la sauvegarde sur Sloop.</p>
+            </div>
+            <span class="video-cta">Ouvrir la vidéo →</span>
+          </a>
+          <a class="video-card" href="https://www.youtube.com/watch?v=uF-nBjOCtPU&list=PLED7eOeauVS0" target="_blank" rel="noopener">
+            <div>
+              <div class="video-thumb"><img src="../images/thumbs/yt-uF-nBjOCtPU.jpg" alt="Playlist de démos FM-1" /></div>
+              <span class="video-platform yt">YOUTUBE</span>
+              <h4>Playlist de démos FM-1</h4>
+              <p>Plusieurs vidéos de jeu et d'exploration des fonctions du FM-1.</p>
+            </div>
+            <span class="video-cta">Ouvrir la playlist →</span>
+          </a>
+          <a class="video-card" href="https://www.youtube.com/watch?v=5MPWMOAaorg&list=RD5MPWMOAaorg&start_radio=1" target="_blank" rel="noopener">
+            <div>
+              <div class="video-thumb"><img src="../images/thumbs/yt-5MPWMOAaorg.jpg" alt="Découverte du firmware Skiff" /></div>
+              <span class="video-platform yt">YOUTUBE</span>
+              <h4>Skiff&nbsp;: 6 pistes et 14 moteurs</h4>
+              <p>Découvre tout ce qu'un autre grand firmware communautaire sait faire sur le FM-1.</p>
+            </div>
+            <span class="video-cta">Ouvrir la vidéo →</span>
+          </a>
+          <a class="video-card" href="https://www.youtube.com/watch?v=VWpNbJ-RDuA&list=RD5MPWMOAaorg&index=3" target="_blank" rel="noopener">
+            <div>
+              <div class="video-thumb"><img src="../images/thumbs/yt-VWpNbJ-RDuA.jpg" alt="Reprise de Running Up That Hill" /></div>
+              <span class="video-platform yt">YOUTUBE</span>
+              <h4>Reprise&nbsp;: «&nbsp;Running Up That Hill&nbsp;»</h4>
+              <p>Un live jam rétro super énergique sur FM-1 + Sloop&nbsp;!</p>
+            </div>
+            <span class="video-cta">Ouvrir la vidéo →</span>
+          </a>
+          <a class="video-card" href="https://www.youtube.com/watch?v=U9ZwaX9LVOw" target="_blank" rel="noopener">
+            <div>
+              <div class="video-thumb"><img src="../images/thumbs/yt-U9ZwaX9LVOw.jpg" alt="Tour complet de Sloop par Decimal" /></div>
+              <span class="video-platform yt">YOUTUBE</span>
+              <h4>Tour complet du firmware Sloop</h4>
+              <p>Decimal présente les pistes, synthés, batterie et pages d'effets en détail.</p>
+            </div>
+            <span class="video-cta">Ouvrir la vidéo →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Lien vers la page parents -->
+    <section>
+      <div class="wrap">
+        <div class="bridge-banner warn-bg">
+          <div>
+            <h3>Pour les parents&nbsp;: flasher sans stress &amp; dépannage</h3>
+            <p>Un firmware a fait disparaître le menu <strong>Update</strong>&nbsp;? Pas de panique, la page parents explique comment le restaurer depuis un ordinateur.</p>
+          </div>
+          <a class="btn btn-warn" href="./parents.html">Aller à «&nbsp;Pour les parents&nbsp;» →</a>
         </div>
       </div>
     </section>
@@ -69,9 +639,10 @@
 
   <footer>
     <div class="footer-inner">
-      <div>Entrée bilingue préparée pour la famille de Liam (宁宇轩).</div>
-      <div><a href="../index.html">← 返回中文主页</a></div>
+      <div>Guide M-VAVE FM-1 écrit spécialement pour <strong>Liam (宁宇轩)</strong></div>
     </div>
   </footer>
+
+  <script src="../assets/app.js"></script>
 </body>
 </html>
