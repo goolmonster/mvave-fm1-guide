@@ -32,14 +32,14 @@
   </header>
 
   <main>
-    <!-- 页头 -->
     <section class="hero" style="padding-bottom: 34px;">
       <div class="wrap">
         <h1 class="hero-title" style="font-size: clamp(28px, 4.2vw, 42px);">
           给爸爸妈妈的 <span style="color:var(--warn)">刷机避坑</span> 与共玩指南
         </h1>
         <p class="hero-desc">
-          这一页专门整理了陪 <strong>Liam（宁宇轩）</strong> 玩 M-VAVE FM-1 时最需要注意的安全细节：刷固件前怎么准备、万一刷完找不到 <code>Update</code> 菜单怎么用电脑救回，以及日常保护听力和添置配件的建议。
+          这一页整理了陪 <strong>Liam（宁宇轩）</strong> 玩 M-VAVE FM-1 时最需要注意的安全细节：刷固件注意事项、万一刷完找不到 <code>Update</code> 怎么用电脑救回，以及护耳和 MIDI 配件选购提醒。<br />
+          <span style="font-size: 14px; color: var(--dim);">小彩蛋：FM-1 致敬的 Yamaha DX7 就是《Take On Me》、《壮志凌云（Top Gun）》原声和迈克尔·杰克逊《Bad》专辑里那种经典的 80 年代电钢琴音色来源。</span>
         </p>
         <div class="btn-row">
           <a class="btn btn-warn" href="#rescue">直达救砖步骤 ↓</a>
@@ -49,28 +49,26 @@
       </div>
     </section>
 
-    <!-- 1. 三条安心原则 -->
     <section>
       <div class="wrap">
         <h2 class="section-title">刷固件前，先记住这 3 条安心原则</h2>
         <div class="grid-3">
           <div class="card accent-top top-ok">
-            <h3>1. 浏览器 + 数据线</h3>
-            <p>打开 <a href="https://thefirmwarehub.com/" target="_blank" rel="noopener">The Firmware Hub</a> 请使用 <strong>Chrome 或 Edge</strong>，并用<strong>能传数据</strong>的 USB-C 线连接电脑（纯充电线无法识别）。刷机过程在本地完成，无需安装驱动。</p>
+            <h3>1. 浏览器 + 数据线，中途别拔线</h3>
+            <p>打开 <a href="https://thefirmwarehub.com/" target="_blank" rel="noopener">The Firmware Hub</a>（英文站）请用 <strong>Chrome 或 Edge</strong>，并接上<strong>能传数据的 USB-C 数据线</strong>（纯充电线不行）。<strong>刷机途中严禁拔线或关机！</strong></p>
           </div>
           <div class="card accent-top top-cyan">
-            <h3>2. 先记下当前固件名</h3>
-            <p>开源固件均为全球社区开发者自制。如果 Liam 刚好捏出喜欢的音色或熟悉了某个界面，刷新的之前可以拍张照记下固件名称，方便以后随时刷回来。</p>
+            <h3>2. 提前备份/记下喜欢的固件</h3>
+            <p>切换第三方固件<strong>可能清空或覆盖原固件里保存的曲子和音色</strong>。如果 Liam 刚好编出了满意的作品，刷新的之前先拍张照记下固件名称或做好备份。</p>
           </div>
           <div class="card accent-top top-orange">
             <h3>3. 随时能回官方版本</h3>
-            <p>想恢复出厂状态非常简单：在 The Firmware Hub 的 <code>#official</code> 区域可一键刷回 <strong>官方 V15</strong>，或前往 <code>m-vave.com/download</code> 使用官方工具安装 V16。</p>
+            <p>想恢复出厂状态非常简单：在 The Firmware Hub 的 <code>#official</code> 区域可一键刷回 <strong>官方 V15</strong>，或前往 <code>m-vave.com/download</code> 安装官方 V16。</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 2. 重点避坑：没有 Update 了怎么办 -->
     <section id="rescue">
       <div class="wrap">
         <h2 class="section-title">重点避坑：有些固件刷完后，没有 “Update” 选项了！</h2>
@@ -78,8 +76,8 @@
         <div class="callout">
           <h3>先别慌——这通常不是“变砖”！</h3>
           <p>
-            部分第三方固件为了精简菜单或改造界面，刷进去之后你在机器屏幕上可能<strong>找不到原来的 <code>Update</code>（升级）入口</strong>，或者网页暂时识别不到设备。
-            但 FM-1 的芯片自带<strong>无法被擦除的底层下载模式（ROM Bootloader）</strong>，只要连到电脑上，绝大多数情况都能轻松刷回固件！
+            部分第三方固件为了精简菜单或改造界面，刷进去之后你在机器屏幕上可能<strong>找不到原来的 <code>Update</code>（升级）入口</strong>。
+            FM-1 的芯片自带<strong>无法被擦除的底层下载模式（ROM Bootloader）</strong>，只要连到电脑上，绝大多数情况都能轻松刷回固件！
           </p>
         </div>
 
@@ -100,9 +98,9 @@
             <div>
               <h3>连到电脑，用恢复工具刷回固件</h3>
               <ul>
-                <li>用 USB-C 数据线将 FM-1 连到电脑（Windows / macOS / Linux 均可）。</li>
+                <li>用 <strong>USB-C 数据线</strong>将 FM-1 连到电脑（Windows / macOS / Linux 均可）。</li>
                 <li><strong>macOS 家长特别注意</strong>：电脑若弹窗提示“<em>此电脑不能读取您连接的磁盘</em>”（底层显示为 <code>WL82 UBOOT1.00</code>），请务必点击 <strong>“忽略（Ignore）”</strong>，<strong>千万不要点“初始化 / 格式化”！</strong></li>
-                <li>前往 <a href="https://thefirmwarehub.com/tools/rescue/" target="_blank" rel="noopener">thefirmwarehub.com/tools/rescue/</a> 选择适合的电脑端恢复工具，<strong>先做一次完整闪存备份</strong>，再写入你想恢复的 <code>.fwsc</code> 固件包或官方固件。</li>
+                <li>前往 <a href="https://thefirmwarehub.com/tools/rescue/" target="_blank" rel="noopener">thefirmwarehub.com/tools/rescue/</a> 选择电脑端恢复工具，<strong>先做一次完整闪存备份</strong>，再写入你想恢复的 <code>.fwsc</code> 固件包或官方固件。</li>
               </ul>
             </div>
           </div>
@@ -139,34 +137,32 @@
       </div>
     </section>
 
-    <!-- 3. 亲子共玩小建议 -->
-    <section>
+    <section id="tips">
       <div class="wrap">
         <h2 class="section-title">给家长的亲子共玩小建议</h2>
         <div class="grid-3">
           <div class="card accent-top top-pink">
             <h3>🎧 保护听力第一</h3>
-            <p>给 Liam 接耳机玩合成器时，建议先把 <strong>MASTER 主音量拧到最低</strong>，再慢慢调到舒适大小——有些电子音色和失真效果的音量变化比较突然。</p>
+            <p>接耳机前，先把主音量（原厂固件叫 <strong>MASTER</strong>，不同固件位置可能不同）拧到最低再慢慢调大——有些电子音色的音量变化比较突然。</p>
           </div>
           <div class="card accent-top top-ok">
             <h3>🎯 从小目标开始</h3>
-            <p>不用第一天就研究复杂的“6 算子 FM 参数”。先陪他学会 <strong>换 3 个喜欢的音色 + 拧 2 个旋钮 + 按出一段小旋律</strong>，孩子就会超有成就感！</p>
+            <p>不用第一天就研究复杂的 FM 参数。先陪他学会 <strong>换 3 个喜欢的音色 + 拧 2 个旋钮 + 按出一段小旋律</strong>，孩子就会超有成就感！</p>
           </div>
           <div class="card accent-top top-blue">
             <h3>🛒 配件升级与选购提醒</h3>
-            <p>推荐顺序：<strong>① 有线耳机 / 桌面小音箱 → ② 25 键 MIDI 键盘 → ③ 3D 打印旋钮与支架</strong>。<br />选购 MIDI 键盘时请注意：如果打算用线直连，建议选带 <strong>3.5mm TRS MIDI OUT（Type-A 标准）</strong> 的型号（如 <strong>M-VAVE SMK-25</strong>）；买成 Type-B 线会没信号，若键盘只有传统 5 针圆口，加一根“5 针转 3.5mm Type-A”转接线即可。</p>
+            <p>推荐顺序：<strong>① 有线耳机 / 桌面小音箱 → ② 25 键 MIDI 键盘 → ③ 3D 打印旋钮与支架</strong>。<br />选购 MIDI 键盘时请注意：如果打算用线直连，建议选带 <strong>3.5 mm TRS MIDI OUT（Type-A 标准）</strong> 的型号（如 <strong>M-VAVE SMK-25</strong>）；买成 Type-B 线会没信号，若键盘只有传统 5 针圆口，加一根“5 针转 3.5 mm Type-A”转接线即可。</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 4. 返回儿童页 -->
     <section>
       <div class="wrap">
         <div class="bridge-banner">
           <div>
             <h3>准备好和 Liam 一起探索声音游乐场了吗？</h3>
-            <p>回到孩子主页面，一起按按迷你 FM 音效玩具、挑一个喜欢的固件卡带吧！</p>
+            <p>回到孩子主页面，挑一个喜欢的固件卡带吧！</p>
           </div>
           <a class="btn btn-primary" href="./index.html">← 回到「给 Liam 看」</a>
         </div>
@@ -177,7 +173,7 @@
   <footer>
     <div class="footer-inner">
       <div>M-VAVE FM-1 家长进阶与避坑指南 · 工具信息以 <a href="https://thefirmwarehub.com/tools/rescue/" target="_blank" rel="noopener">The Firmware Hub</a> 最新说明为准</div>
-      <div><a href="./index.html">给 Liam 看</a> · <a href="./fr/index.html" lang="fr">Version française (bientôt)</a></div>
+      <div><a href="./index.html">给 Liam 看</a> · <a href="./fr/parents.html" lang="fr">FR</a></div>
     </div>
   </footer>
 </body>
